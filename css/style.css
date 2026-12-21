@@ -705,3 +705,6 @@ header.home-header::before{content:"";position:absolute;left:0;right:0;bottom:0;
 .hero-amaravati .hero-art{margin:22px auto 28px}
 .hero-amaravati .hero-art img{max-width:min(720px,100%)}
 @media(max-width:900px){.hero-amaravati .hero-art img{max-width:100%}.hero.hero-amaravati{padding:32px 14px 48px}}
+.hero-art .photo-credit{display:block;font-style:normal;font-size:.72rem;opacity:.8;margin-top:4px}
+.hero-art .photo-credit a{color:#fde68a;text-decoration:underline}
+.hero-art figcaption{max-width:720px;margin-left:auto;margin-right:auto}
