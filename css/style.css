@@ -698,3 +698,10 @@ header.home-header::before{content:"";position:absolute;left:0;right:0;bottom:0;
   .hero-art img{max-width:300px}
   .hero-amaravati .hero-actions{justify-content:center}
 }
+/* Amaravati hero v2: single column, picture centred and large */
+.hero.hero-amaravati{display:block;max-width:1000px;text-align:center;padding:48px 20px 60px}
+.hero-amaravati .hero-actions{justify-content:center}
+.hero-amaravati .hero-stats{margin:34px auto 0;max-width:820px}
+.hero-amaravati .hero-art{margin:22px auto 28px}
+.hero-amaravati .hero-art img{max-width:min(720px,100%)}
+@media(max-width:900px){.hero-amaravati .hero-art img{max-width:100%}.hero.hero-amaravati{padding:32px 14px 48px}}
