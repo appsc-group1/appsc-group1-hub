@@ -1,0 +1,1114 @@
+## Making of the Constitution
+? The Constituent Assembly of India was set up under the scheme of:
+a) Cripps Mission
+b) Cabinet Mission Plan
+c) Mountbatten Plan
+d) Government of India Act, 1935
+= b
+> The Cabinet Mission Plan of 1946 provided for a Constituent Assembly elected indirectly by provincial assemblies. Its first meeting was on 9 December 1946.
+a: The Cripps Mission (1942) proposed a constitution-making body after the war, but it was rejected.
+c: The Mountbatten Plan (June 1947) dealt with partition.
+d: The 1935 Act did not create a Constituent Assembly.
+
+? Who was the permanent President of the Constituent Assembly?
+a) B.R. Ambedkar
+b) Rajendra Prasad
+c) Sachchidananda Sinha
+d) H.C. Mukherjee
+= b
+> Dr Rajendra Prasad was elected permanent President on 11 December 1946. Sachchidananda Sinha was the temporary President at the first sitting.
+a: Ambedkar chaired the Drafting Committee.
+c: Sachchidananda Sinha was only the temporary President.
+d: H.C. Mukherjee was the Vice-President.
+
+? The Objectives Resolution, later the basis of the Preamble, was moved by:
+a) Jawaharlal Nehru
+b) Sardar Patel
+c) B.R. Ambedkar
+d) K.M. Munshi
+= a
+> Nehru moved the Objectives Resolution on 13 December 1946; it was adopted on 22 January 1947. It became the base of the Preamble.
+b: Patel chaired committees on fundamental rights, minorities and states.
+c: Ambedkar headed the Drafting Committee.
+d: K.M. Munshi was a Drafting Committee member.
+
+? Which words were added to the Preamble by the 42nd Amendment Act, 1976?
+a) Sovereign, Democratic
+b) Socialist, Secular, Integrity
+c) Republic, Fraternity
+d) Justice, Liberty
+= b
+> The 42nd Amendment added "Socialist", "Secular" and "Integrity" (making it "unity and integrity of the Nation"). It is the only amendment to the Preamble so far.
+a: "Sovereign" and "Democratic" were in the original Preamble.
+c: "Republic" and "Fraternity" were original words.
+d: "Justice" and "Liberty" were original words.
+
+? The idea of the Directive Principles of State Policy was borrowed from the Constitution of:
+a) USA
+b) Ireland
+c) Canada
+d) Australia
+= b
+> The DPSPs were taken from the Irish Constitution, which in turn drew on Spain. They are in Part IV (Articles 36-51).
+a: The USA gave fundamental rights and judicial review.
+c: Canada gave a federation with a strong centre and residuary powers with the centre.
+d: Australia gave the concurrent list and joint sitting.
+
+? Which part of the Constitution deals with citizenship?
+a) Part I
+b) Part II
+c) Part III
+d) Part IV
+= b
+> Part II (Articles 5-11) deals with citizenship at the commencement of the Constitution and lets Parliament make laws on citizenship (Citizenship Act, 1955).
+a: Part I deals with the Union and its territory.
+c: Part III deals with Fundamental Rights.
+d: Part IV deals with Directive Principles.
+
+## Fundamental Rights and Duties
+? Which of the following Fundamental Rights is available to foreigners as well?
+a) Article 15
+b) Article 16
+c) Article 19
+d) Article 21
+= d
+> Article 21 (life and personal liberty) is available to all persons, citizens and foreigners. Articles 14, 20, 21, 21A, 22, 23, 24, 25-28 are available to all persons.
+a: Article 15 (no discrimination on grounds of religion, race, caste, sex, place of birth) is for citizens only.
+b: Article 16 (equal opportunity in public employment) is for citizens only.
+c: Article 19 (six freedoms) is for citizens only.
+
+? The right to education for children aged 6-14 was made a Fundamental Right by the:
+a) 42nd Amendment
+b) 44th Amendment
+c) 86th Amendment
+d) 73rd Amendment
+= c
+> The 86th Amendment (2002) inserted Article 21A, changed Article 45 and added a duty in Article 51A(k). The RTE Act came in 2009 and took effect on 1 April 2010.
+a: The 42nd Amendment added Fundamental Duties.
+b: The 44th Amendment removed property as a Fundamental Right.
+d: The 73rd Amendment dealt with Panchayati Raj.
+
+? Which writ is issued to release a person who has been illegally detained?
+a) Mandamus
+b) Habeas Corpus
+c) Certiorari
+d) Quo Warranto
+= b
+> Habeas corpus ("you may have the body") orders that a detained person be produced before the court so the legality of the detention can be checked. It can be issued against both public authorities and private persons.
+a: Mandamus orders a public official to perform a duty.
+c: Certiorari quashes an order of a lower court or tribunal.
+d: Quo warranto questions a person's right to hold a public office.
+
+? The right to property was removed from the list of Fundamental Rights by the:
+a) 42nd Amendment, 1976
+b) 44th Amendment, 1978
+c) 24th Amendment, 1971
+d) 52nd Amendment, 1985
+= b
+> The 44th Amendment deleted Article 31 and 19(1)(f) and made property a legal right under Article 300A.
+a: The 42nd Amendment is the "mini-Constitution" but did not remove the property right.
+c: The 24th Amendment affirmed Parliament's power to amend Fundamental Rights.
+d: The 52nd Amendment added the anti-defection Tenth Schedule.
+
+? Fundamental Duties were added to the Constitution on the recommendation of the:
+a) Sarkaria Commission
+b) Swaran Singh Committee
+c) Punchhi Commission
+d) Verma Committee
+= b
+> The Swaran Singh Committee (1976) recommended Fundamental Duties, added by the 42nd Amendment as Article 51A (Part IVA). There are now 11 duties.
+a: Sarkaria (1983) dealt with Centre-State relations.
+c: Punchhi (2007) also dealt with Centre-State relations.
+d: The Verma Committee (1999) dealt with operationalising Fundamental Duties, but did not recommend adding them.
+
+? In which case did the Supreme Court declare the right to privacy a Fundamental Right?
+a) Maneka Gandhi case
+b) K.S. Puttaswamy case
+c) Kesavananda Bharati case
+d) A.K. Gopalan case
+= b
+> A nine-judge bench in Justice K.S. Puttaswamy v Union of India (2017) held privacy to be intrinsic to Article 21. This led to the DPDP Act, 2023.
+a: Maneka Gandhi (1978) widened Article 21 to "procedure established by law" being fair and just.
+c: Kesavananda Bharati (1973) laid down the basic structure doctrine.
+d: A.K. Gopalan (1950) took a narrow view of Article 21.
+
+## Directive Principles
+? Which Directive Principle asks the State to organise village panchayats?
+a) Article 39A
+b) Article 40
+c) Article 43
+d) Article 48
+= b
+> Article 40 directs the State to organise village panchayats as units of self-government. The 73rd Amendment (1992) gave them constitutional status.
+a: Article 39A is about equal justice and free legal aid.
+c: Article 43 is about a living wage and cottage industries.
+d: Article 48 is about agriculture and animal husbandry.
+
+? Which Article directs the State to protect the environment, forests and wildlife?
+a) Article 48A
+b) Article 49
+c) Article 50
+d) Article 51
+= a
+> Article 48A, added by the 42nd Amendment, directs the State to protect and improve the environment and safeguard forests and wildlife. Article 51A(g) is the matching duty for citizens.
+b: Article 49 is about protecting monuments.
+c: Article 50 is about separating the judiciary from the executive.
+d: Article 51 is about promoting international peace.
+
+? A Uniform Civil Code for citizens is mentioned in:
+a) Article 44
+b) Article 45
+c) Article 46
+d) Article 47
+= a
+> Article 44 says the State shall endeavour to secure a Uniform Civil Code throughout India. Uttarakhand became the first state to bring in a UCC law in 2024.
+b: Article 45 is about early childhood care and education.
+c: Article 46 is about the educational and economic interests of SCs, STs and weaker sections.
+d: Article 47 is about nutrition, public health and prohibition.
+
+## The Union executive
+? The President of India is elected by:
+a) Members of both Houses of Parliament only
+b) Elected members of both Houses of Parliament and elected members of state and UT (Delhi, Puducherry) assemblies
+c) All members of Parliament and state assemblies
+d) The people directly
+= b
+> Under Article 54, the electoral college has elected MPs and elected MLAs of states and of Delhi and Puducherry (added by the 70th Amendment). Voting is by proportional representation with a single transferable vote.
+a: This describes the Vice-President's electoral college (all MPs).
+c: Nominated members are not part of the electoral college.
+d: India has an indirect election for the President.
+
+? Which of the following is NOT a qualification for the President of India?
+a) Citizen of India
+b) Completed 35 years of age
+c) Qualified to be a member of the Lok Sabha
+d) Must be a graduate
+= d
+> Article 58 requires the President to be a citizen, at least 35, qualified for Lok Sabha membership, and not holding an office of profit. No educational qualification is required.
+a: Citizenship is a required qualification.
+b: 35 years of age is required.
+c: Qualification for Lok Sabha membership is required.
+
+? The President can promulgate ordinances under:
+a) Article 72
+b) Article 123
+c) Article 213
+d) Article 356
+= b
+> Article 123 lets the President issue ordinances when Parliament is not in session. An ordinance lapses six weeks after Parliament reassembles unless approved.
+a: Article 72 is about the pardoning power.
+c: Article 213 is the Governor's ordinance power.
+d: Article 356 is President's Rule in states.
+
+? The pardoning power of the President is given under:
+a) Article 72
+b) Article 74
+c) Article 76
+d) Article 161
+= a
+> Article 72 lets the President grant pardons, reprieves, respites and remissions, including in death sentences and court-martial cases.
+b: Article 74 is about the Council of Ministers aiding and advising the President.
+c: Article 76 is about the Attorney General.
+d: Article 161 is the Governor's pardoning power, which does not cover death sentences fully or court-martials.
+
+? Who is the current Vice-President of India (elected September 2025)?
+a) Jagdeep Dhankhar
+b) C.P. Radhakrishnan
+c) M. Venkaiah Naidu
+d) Om Birla
+= b
+> C.P. Radhakrishnan was elected Vice-President in September 2025 after Jagdeep Dhankhar resigned in July 2025. The Vice-President is ex officio Chairman of the Rajya Sabha.
+a: Jagdeep Dhankhar resigned in July 2025.
+c: M. Venkaiah Naidu, from Andhra Pradesh, was Vice-President from 2017 to 2022.
+d: Om Birla is Speaker of the Lok Sabha.
+
+? The maximum size of the Union Council of Ministers is fixed at:
+a) 10% of Lok Sabha members
+b) 15% of Lok Sabha members
+c) 15% of both Houses
+d) No limit
+= b
+> The 91st Amendment (2003) limited the Council of Ministers, including the PM, to 15% of the total strength of the Lok Sabha. For states it is 15% of the assembly, with a minimum of 12.
+a: 10% is not the limit.
+c: The limit is based on the Lok Sabha only.
+d: A limit has existed since 2003.
+
+? The Attorney General of India:
+a) Is appointed by the Chief Justice
+b) Has the right to speak in Parliament but not to vote
+c) Is a member of the Union Cabinet
+d) Must be a member of Parliament
+= b
+> Under Article 88, the Attorney General can speak and take part in proceedings of both Houses but cannot vote. He is appointed by the President under Article 76.
+a: The President appoints the Attorney General.
+c: The Attorney General is not a Cabinet member.
+d: The Attorney General need not be an MP.
+
+## Parliament
+? Money Bills can be introduced only in:
+a) Rajya Sabha
+b) Lok Sabha
+c) Either House
+d) A joint sitting
+= b
+> Under Article 109, a Money Bill can be introduced only in the Lok Sabha, on the President's recommendation. The Rajya Sabha can only recommend changes within 14 days.
+a: The Rajya Sabha cannot introduce Money Bills.
+c: Only the Lok Sabha can introduce them.
+d: There is no joint sitting on a Money Bill.
+
+? Who decides whether a bill is a Money Bill?
+a) The President
+b) The Speaker of the Lok Sabha
+c) The Chairman of the Rajya Sabha
+d) The Finance Minister
+= b
+> Article 110(3) says the Speaker's decision on whether a bill is a Money Bill is final. The Supreme Court has said this decision can be reviewed in some cases.
+a: The President recommends introduction but does not certify.
+c: The Chairman of the Rajya Sabha has no role in certification.
+d: The Finance Minister introduces budget bills but does not certify them.
+
+? A joint sitting of both Houses of Parliament is presided over by:
+a) The President
+b) The Vice-President
+c) The Speaker of the Lok Sabha
+d) The Prime Minister
+= c
+> Under Article 108, the Speaker presides over a joint sitting; in his absence, the Deputy Speaker, then the Deputy Chairman of the Rajya Sabha. Joint sittings cannot be held for Money Bills or Constitution Amendment Bills.
+a: The President summons a joint sitting but does not preside.
+b: The Vice-President does not preside over joint sittings.
+d: The PM does not preside over Parliament.
+
+? The Rajya Sabha has exclusive power to:
+a) Pass a no-confidence motion
+b) Authorise Parliament to legislate on a State List subject (Article 249)
+c) Introduce Money Bills
+d) Approve the Budget
+= b
+> Under Article 249, the Rajya Sabha can pass a resolution by two-thirds of members present and voting to let Parliament make laws on a State List subject. It can also create new All India Services (Article 312).
+a: No-confidence motions are only in the Lok Sabha.
+c: Money Bills are introduced only in the Lok Sabha.
+d: Demands for grants are voted only by the Lok Sabha.
+
+? How many members can the President nominate to the Rajya Sabha?
+a) 2
+b) 10
+c) 12
+d) 14
+= c
+> Under Article 80, the President nominates 12 members with special knowledge of literature, science, art and social service. The two Anglo-Indian nominations to the Lok Sabha ended in 2020 (104th Amendment).
+a: 2 was the number of Anglo-Indians nominated to the Lok Sabha earlier.
+b: 10 is not the correct figure.
+d: 14 is not the correct figure.
+
+? How many Lok Sabha and Rajya Sabha seats does Andhra Pradesh have?
+a) 25 Lok Sabha, 11 Rajya Sabha
+b) 42 Lok Sabha, 18 Rajya Sabha
+c) 17 Lok Sabha, 7 Rajya Sabha
+d) 25 Lok Sabha, 18 Rajya Sabha
+= a
+> After bifurcation in 2014, AP has 25 Lok Sabha seats and 11 Rajya Sabha seats. Its Legislative Assembly has 175 seats and its Legislative Council 58.
+b: 42 and 18 were the figures for undivided AP.
+c: 17 and 7 are Telangana's figures.
+d: 18 Rajya Sabha seats belonged to undivided AP.
+
+? The "Zero Hour" in Parliament:
+a) Is mentioned in the Rules of Procedure
+b) Is an Indian innovation, starting right after Question Hour
+c) Is used only for Money Bills
+d) Is the time for the President's address
+= b
+> Zero Hour is an informal Indian practice from the 1960s; it starts after Question Hour (around 12 noon) for raising urgent matters. It is not mentioned in the Rules.
+a: Zero Hour is not in the Rules of Procedure.
+c: It has nothing to do with Money Bills.
+d: The President's address is a separate event.
+
+? The anti-defection law is contained in which Schedule of the Constitution?
+a) Eighth
+b) Ninth
+c) Tenth
+d) Eleventh
+= c
+> The Tenth Schedule was added by the 52nd Amendment (1985). The Speaker or Chairman decides disqualification. The 91st Amendment (2003) removed the "split" exception and kept only merger of two-thirds.
+a: The Eighth Schedule lists 22 languages.
+b: The Ninth Schedule protects certain land laws from judicial review.
+d: The Eleventh Schedule lists 29 subjects for panchayats.
+
+? Which Committee of Parliament is chaired by a member of the Opposition by convention?
+a) Estimates Committee
+b) Public Accounts Committee
+c) Committee on Public Undertakings
+d) Business Advisory Committee
+= b
+> Since 1967, the Chairman of the Public Accounts Committee is from the Opposition. The PAC examines the CAG's audit reports.
+a: The Estimates Committee is chaired by a ruling party member.
+c: The Committee on Public Undertakings has no such convention.
+d: The Business Advisory Committee is chaired by the Speaker.
+
+## Judiciary
+? The basic structure doctrine was laid down in:
+a) Golaknath case, 1967
+b) Kesavananda Bharati case, 1973
+c) Minerva Mills case, 1980
+d) S.R. Bommai case, 1994
+= b
+> In Kesavananda Bharati (1973), a 13-judge bench held that Parliament can amend any part of the Constitution but cannot destroy its basic structure.
+a: Golaknath held that Parliament could not amend Fundamental Rights.
+c: Minerva Mills applied the doctrine to strike down parts of the 42nd Amendment.
+d: S.R. Bommai dealt with Article 356 and federalism.
+
+? Who is the Chief Justice of India from November 2025?
+a) D.Y. Chandrachud
+b) Sanjiv Khanna
+c) B.R. Gavai
+d) Surya Kant
+= d
+> Justice Surya Kant became the 53rd Chief Justice of India on 24 November 2025, after B.R. Gavai retired. His term runs till February 2027.
+a: D.Y. Chandrachud retired in November 2024.
+b: Sanjiv Khanna retired in May 2025.
+c: B.R. Gavai served from May to November 2025.
+
+? The advisory jurisdiction of the Supreme Court is under:
+a) Article 131
+b) Article 136
+c) Article 143
+d) Article 32
+= c
+> Under Article 143, the President can refer a question of law or fact to the Supreme Court for its opinion. In November 2025, the Court gave its opinion on the Presidential Reference about timelines for Governors and the President on state bills.
+a: Article 131 is original jurisdiction in Centre-State disputes.
+b: Article 136 is special leave to appeal.
+d: Article 32 is the right to constitutional remedies.
+
+? Public Interest Litigation (PIL) in India was pioneered by:
+a) Justices P.N. Bhagwati and V.R. Krishna Iyer
+b) Justices H.J. Kania and Patanjali Sastri
+c) Justices Y.V. Chandrachud and A.N. Ray
+d) Justices J.S. Verma and A.S. Anand
+= a
+> PIL grew in the late 1970s and 1980s through judges like P.N. Bhagwati and V.R. Krishna Iyer, who relaxed locus standi so anyone could approach the court for the disadvantaged.
+b: Kania and Sastri were early CJIs before PIL.
+c: Chandrachud and Ray were CJIs, but PIL is credited mainly to Bhagwati and Krishna Iyer.
+d: Verma and Anand came later.
+
+? The High Court of Andhra Pradesh at Amaravati started functioning from:
+a) 1 January 2019
+b) 2 June 2014
+c) 1 November 1956
+d) 15 August 2020
+= a
+> A separate High Court for AP began on 1 January 2019, with its seat at Amaravati. Before that, a common High Court at Hyderabad served both states.
+b: On 2 June 2014, both states shared the Hyderabad High Court.
+c: In 1956 the AP High Court was at Hyderabad.
+d: 15 August 2020 is not linked to this.
+
+? A judge of the Supreme Court can be removed by:
+a) The President on the advice of the CJI
+b) The President after an address by each House of Parliament passed by a special majority
+c) The Lok Sabha alone
+d) The Chief Justice
+= b
+> Under Article 124(4), a judge can be removed for proved misbehaviour or incapacity by the President after each House passes an address by a majority of total membership and two-thirds of those present and voting. The Judges (Inquiry) Act, 1968 lays down the procedure.
+a: The CJI has no power to advise removal.
+c: Both Houses must pass the address.
+d: The CJI cannot remove a judge.
+
+## Federalism and states
+? Which Article provides for President's Rule in a state?
+a) Article 352
+b) Article 356
+c) Article 360
+d) Article 365
+= b
+> Article 356 allows President's Rule if the state government cannot be carried on as per the Constitution. The S.R. Bommai case (1994) limited its misuse.
+a: Article 352 is National Emergency.
+c: Article 360 is Financial Emergency.
+d: Article 365 lets the President treat a state's failure to follow Union directions as a breakdown, but Article 356 is the main provision.
+
+? The Governor of a state is appointed by:
+a) The Chief Minister
+b) The President
+c) The state legislature
+d) The Chief Justice of the High Court
+= b
+> Under Article 155, the President appoints the Governor by warrant. The Governor holds office during the President's pleasure (Article 156).
+a: The CM does not appoint the Governor.
+c: The legislature does not elect the Governor.
+d: The Chief Justice of the High Court administers the oath.
+
+? The Inter-State Council was set up in 1990 under Article 263 on the recommendation of:
+a) Sarkaria Commission
+b) Rajamannar Committee
+c) Administrative Reforms Commission
+d) Punchhi Commission
+= a
+> The Sarkaria Commission recommended a permanent Inter-State Council, set up in 1990 under Article 263. The Prime Minister chairs it.
+b: The Rajamannar Committee (1969) was set up by Tamil Nadu on state autonomy.
+c: The first ARC (1966) made other recommendations.
+d: The Punchhi Commission came in 2007, after the council existed.
+
+? Under Article 280, the Finance Commission is constituted every:
+a) 3 years
+b) 5 years
+c) 6 years
+d) 10 years
+= b
+> The President sets up a Finance Commission every five years (or earlier) to recommend sharing of taxes between the Centre and states. The 16th FC (Arvind Panagariya) recommended 41% for states for 2026-31.
+a: 3 years is not the interval.
+c: 6 years is not the interval.
+d: 10 years is not the interval.
+
+? Andhra Pradesh's Legislative Council was revived in:
+a) 1985
+b) 2007
+c) 2014
+d) 2020
+= b
+> AP's Legislative Council was abolished in 1985 and revived in 2007 through the AP Legislative Council Act, 2005. Councils are created or abolished under Article 169.
+a: 1985 is the year it was abolished.
+c: 2014 is the year of bifurcation.
+d: In 2020 the assembly resolved to abolish it, but Parliament did not act and the resolution was later withdrawn.
+
+## Local government
+? The 73rd Constitutional Amendment Act, 1992 added which Schedule?
+a) Tenth
+b) Eleventh
+c) Twelfth
+d) Ninth
+= b
+> The 73rd Amendment added Part IX and the Eleventh Schedule with 29 subjects for panchayats. It came into force on 24 April 1993 (National Panchayati Raj Day).
+a: The Tenth Schedule is about anti-defection.
+c: The Twelfth Schedule (18 subjects) was added by the 74th Amendment for municipalities.
+d: The Ninth Schedule was added in 1951.
+
+? Which committee recommended the three-tier Panchayati Raj system in 1957?
+a) Ashok Mehta Committee
+b) Balwant Rai Mehta Committee
+c) G.V.K. Rao Committee
+d) L.M. Singhvi Committee
+= b
+> The Balwant Rai Mehta Committee (1957) recommended democratic decentralisation with three tiers. Rajasthan (Nagaur, 2 October 1959) was first, followed by Andhra Pradesh (1959).
+a: Ashok Mehta (1977) recommended a two-tier system.
+c: G.V.K. Rao (1985) dealt with administrative arrangements for rural development.
+d: L.M. Singhvi (1986) recommended constitutional status for panchayats.
+
+? Which was the second state to introduce Panchayati Raj in 1959?
+a) Andhra Pradesh
+b) Kerala
+c) Gujarat
+d) Bihar
+= a
+> Rajasthan introduced Panchayati Raj on 2 October 1959, and Andhra Pradesh followed on 1 November 1959.
+b: Kerala introduced it later.
+c: Gujarat introduced it later.
+d: Bihar introduced it later.
+
+? The Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA) applies to:
+a) Fifth Schedule areas
+b) Sixth Schedule areas
+c) All urban areas
+d) Union Territories only
+= a
+> PESA extends Part IX to Fifth Schedule areas with special powers for gram sabhas over land, minor forest produce and money lending. It is based on the Bhuria Committee report. AP has Fifth Schedule areas in its Agency tracts.
+b: Sixth Schedule areas (in the North-East) have autonomous district councils.
+c: PESA has nothing to do with urban areas.
+d: PESA covers states with Fifth Schedule areas.
+
+? In Andhra Pradesh, the village and ward secretariat system started in:
+a) 2014
+b) 2019
+c) 2022
+d) 2024
+= b
+> AP launched village and ward secretariats on 2 October 2019, with about 15,000 secretariats and volunteers delivering services near people's homes.
+a: In 2014 the state was bifurcated; this system did not yet exist.
+c: 2022 is too late.
+d: 2024 is too late.
+
+## Constitutional and other bodies
+? Which of the following is a constitutional body?
+a) NITI Aayog
+b) National Human Rights Commission
+c) Election Commission of India
+d) Central Vigilance Commission
+= c
+> The Election Commission is created by Article 324. NITI Aayog was set up by a Cabinet resolution in 2015; NHRC by the Protection of Human Rights Act, 1993; CVC by the CVC Act, 2003.
+a: NITI Aayog is an executive body.
+b: NHRC is a statutory body.
+d: CVC is a statutory body.
+
+? The Comptroller and Auditor General of India is appointed under:
+a) Article 148
+b) Article 315
+c) Article 324
+d) Article 338
+= a
+> Article 148 provides for the CAG, appointed by the President. The CAG audits Union and state accounts and is removed like a Supreme Court judge.
+b: Article 315 is about Public Service Commissions.
+c: Article 324 is about the Election Commission.
+d: Article 338 is about the National Commission for Scheduled Castes.
+
+? Members of a State Public Service Commission (like APPSC) are appointed by:
+a) The President
+b) The Governor
+c) The Chief Minister
+d) The Chief Justice of the High Court
+= b
+> Under Article 316, the Governor appoints the chairman and members of a State PSC. They can be removed only by the President after a Supreme Court inquiry (Article 317).
+a: The President appoints UPSC members, not state PSC members.
+c: The CM advises, but the Governor appoints.
+d: The Chief Justice has no role in appointment.
+
+? The Lokpal and Lokayuktas Act was passed in:
+a) 2005
+b) 2013
+c) 2016
+d) 2019
+= b
+> The Lokpal and Lokayuktas Act was passed in 2013. The first Lokpal, Justice Pinaki Chandra Ghose, was appointed in March 2019.
+a: 2005 is the year of the RTI Act.
+c: 2016 saw an amendment on asset disclosure.
+d: 2019 is when the first Lokpal was appointed.
+
+? The Right to Information Act, 2005 gives a citizen the right to get information within how many days normally?
+a) 15 days
+b) 30 days
+c) 45 days
+d) 60 days
+= b
+> The Public Information Officer must give information within 30 days; within 48 hours if it concerns life or liberty. The DPDP Act, 2023 amended Section 8(1)(j) on personal information.
+a: 15 days is not the general limit.
+c: 45 days is not the time limit; even with third-party information the limit is 40 days.
+d: 60 days is not correct.
+
+? The National Commission for Women is a:
+a) Constitutional body
+b) Statutory body
+c) Executive body under NITI Aayog
+d) Non-governmental organisation
+= b
+> The NCW was set up in 1992 under the National Commission for Women Act, 1990. Statutory bodies are created by laws of Parliament.
+a: The NCW is not mentioned in the Constitution.
+c: It is not under NITI Aayog.
+d: It is a government body.
+
+? Which Constitutional Amendment gave constitutional status to the National Commission for Backward Classes?
+a) 101st
+b) 102nd
+c) 103rd
+d) 105th
+= b
+> The 102nd Amendment (2018) inserted Article 338B, making NCBC a constitutional body. The 105th Amendment (2021) restored states' power to identify OBCs.
+a: The 101st Amendment brought in GST.
+c: The 103rd Amendment gave 10% EWS reservation.
+d: The 105th Amendment dealt with states' OBC lists.
+
+## Elections
+? The minimum voting age was lowered from 21 to 18 by the:
+a) 52nd Amendment
+b) 61st Amendment
+c) 69th Amendment
+d) 73rd Amendment
+= b
+> The 61st Amendment (1988) amended Article 326, lowering the voting age to 18 from 1989.
+a: The 52nd Amendment is the anti-defection law.
+c: The 69th Amendment created the National Capital Territory of Delhi.
+d: The 73rd Amendment dealt with panchayats.
+
+? The Chief Election Commissioner can be removed:
+a) By the President at will
+b) In the same manner and on the same grounds as a Supreme Court judge
+c) By the Prime Minister
+d) By a resolution of the Lok Sabha only
+= b
+> Under Article 324(5), the CEC can be removed only like a Supreme Court judge. Election Commissioners are removed on the CEC's recommendation. The 2023 CEC and ECs Act sets a selection panel of PM, a Union Minister and the Leader of Opposition.
+a: The President cannot remove the CEC at will.
+c: The PM has no power to remove the CEC.
+d: Both Houses must act, as for a judge.
+
+? The Model Code of Conduct for elections is:
+a) A law passed by Parliament
+b) A set of guidelines agreed by political parties and enforced by the Election Commission
+c) Part of the Constitution
+d) Part of the Representation of the People Act, 1951
+= b
+> The Model Code is a consensus document of parties; the ECI enforces it from the announcement of the schedule. It has no statutory backing, though some parts overlap with laws.
+a: It is not a law of Parliament.
+c: It is not in the Constitution.
+d: It is not part of the RP Act.
+
+? NOTA (None of the Above) was introduced following a Supreme Court judgement in:
+a) 2009
+b) 2013
+c) 2015
+d) 2019
+= b
+> In PUCL v Union of India (2013), the Supreme Court directed the ECI to provide a NOTA option on EVMs. It was first used in the 2013 assembly elections.
+a: 2009 is too early.
+c: 2015 is too late.
+d: 2019 is too late.
+
+## Governance
+? The Citizen's Charter concept in India was adopted from:
+a) USA
+b) United Kingdom
+c) Canada
+d) Australia
+= b
+> The Citizen's Charter idea came from the UK (John Major's government, 1991). India adopted it in 1997.
+a: The USA did not originate this concept.
+c: Canada did not originate this concept.
+d: Australia did not originate this concept.
+
+? The Second Administrative Reforms Commission (2005) was chaired initially by:
+a) Veerappa Moily
+b) Morarji Desai
+c) K. Hanumanthaiya
+d) V. Ramachandran
+= a
+> M. Veerappa Moily chaired the Second ARC from 2005 until 2009, when V. Ramachandran took over. It submitted 15 reports, including on ethics in governance and RTI.
+b: Morarji Desai chaired the first ARC (1966) initially.
+c: K. Hanumanthaiya took over the first ARC later.
+d: V. Ramachandran took over the Second ARC later, not initially.
+
+? Which of the following is the National Statistics Office's flagship survey on employment?
+a) PLFS
+b) NFHS
+c) ASI
+d) SRS
+= a
+> The Periodic Labour Force Survey (PLFS), started in 2017, measures employment and unemployment; monthly urban and rural estimates began in 2025.
+b: NFHS (National Family Health Survey) is run by the Health Ministry through IIPS.
+c: ASI is the Annual Survey of Industries.
+d: SRS (Sample Registration System) is run by the Registrar General for birth and death rates.
+
+? Social audit of a government scheme was first made mandatory by law for:
+a) MGNREGA
+b) PDS
+c) Swachh Bharat
+d) Jan Dhan
+= a
+> Section 17 of MGNREGA (2005) required gram sabhas to conduct social audits. Andhra Pradesh set up a pioneering Society for Social Audit, Accountability and Transparency (SSAAT) in 2009.
+b: PDS social audits are encouraged but MGNREGA was first to make them mandatory by law.
+c: Swachh Bharat does not have a legal social audit mandate of this kind.
+d: Jan Dhan is a banking scheme.
+
+? The VB-G RAM G framework that replaced MGNREGA from 1 July 2026 guarantees how many days of work per rural household a year?
+a) 100
+b) 125
+c) 150
+d) 200
+= b
+> The Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Act raised the guarantee from 100 to 125 days. It replaced MGNREGA from 1 July 2026, with a shared funding pattern for states.
+a: 100 days was the old MGNREGA guarantee.
+c: 150 days was available earlier only in drought or forest areas as an extension.
+d: 200 days is not the guarantee.
+
+## Ethics and governance
+? "Integrity", "objectivity" and "accountability" are among the Nolan Principles of public life, which come from:
+a) United Kingdom
+b) United States
+c) India's Second ARC
+d) The United Nations
+= a
+> The Nolan Committee (UK, 1995) set out seven principles: selflessness, integrity, objectivity, accountability, openness, honesty and leadership.
+b: The US did not frame the Nolan principles.
+c: The Second ARC referred to them but did not create them.
+d: The UN did not frame them.
+
+? Emotional intelligence as a concept was popularised by:
+a) Daniel Goleman
+b) Abraham Maslow
+c) Howard Gardner
+d) Max Weber
+= a
+> Daniel Goleman's book "Emotional Intelligence" (1995) popularised the idea, with five parts: self-awareness, self-regulation, motivation, empathy and social skills.
+b: Maslow gave the hierarchy of needs.
+c: Gardner gave multiple intelligences, a related but different idea.
+d: Weber gave the theory of bureaucracy.
+
+? The "Probity in governance" concept mainly means:
+a) Speed of decision making
+b) Adherence to ethical and moral values, honesty and integrity in public life
+c) Use of technology
+d) Political neutrality only
+= b
+> Probity means integrity and uprightness in public affairs, ensuring that decisions are transparent, accountable and free of corruption. Laws like RTI, Lokpal and the Prevention of Corruption Act support it.
+a: Speed is efficiency, not probity.
+c: Technology can help, but it is not the meaning of probity.
+d: Neutrality is one part of civil service values, not the whole of probity.
+
+## Rights and laws
+? The Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act was enacted in:
+a) 1955
+b) 1976
+c) 1989
+d) 1995
+= c
+> The SC/ST (Prevention of Atrocities) Act was passed in 1989 and amended in 2015 and 2018. The Protection of Civil Rights Act came in 1955 (as the Untouchability (Offences) Act).
+a: 1955 is the Protection of Civil Rights Act.
+b: 1976 is when the 1955 Act was renamed and strengthened.
+d: 1995 is when the Atrocities Act rules were framed.
+
+? The three new criminal laws, the Bharatiya Nyaya Sanhita, BNSS and Bharatiya Sakshya Adhiniyam, came into force on:
+a) 1 January 2024
+b) 1 July 2024
+c) 15 August 2024
+d) 1 April 2025
+= b
+> The BNS (replacing the IPC), BNSS (replacing the CrPC) and BSA (replacing the Evidence Act) came into force on 1 July 2024.
+a: They were passed in December 2023 but came into force on 1 July 2024.
+c: 15 August 2024 is not the date.
+d: 1 April 2025 is not the date.
+
+? The Digital Personal Data Protection Rules were notified in:
+a) August 2023
+b) November 2025
+c) January 2024
+d) March 2026
+= b
+> The DPDP Act was passed in August 2023, and the DPDP Rules were notified in November 2025, with a phased roll-out. A Data Protection Board decides complaints.
+a: August 2023 is when the Act itself was passed.
+c: January 2024 saw only draft discussions.
+d: March 2026 is not the notification date.
+
+? The Women's Reservation Act (Nari Shakti Vandan Adhiniyam) reserves for women:
+a) One-third of seats in the Lok Sabha and state assemblies
+b) One-half of seats in Parliament
+c) One-third of Rajya Sabha seats
+d) One-third of seats in panchayats only
+= a
+> The 106th Amendment (2023) reserves one-third of seats in the Lok Sabha, state assemblies and the Delhi assembly for women. It takes effect after the next census and delimitation.
+b: The reservation is one-third, not half.
+c: The Rajya Sabha and Legislative Councils are not covered.
+d: Panchayat reservation (one-third, 50% in many states including AP) came through the 73rd Amendment and state laws.
+
+? The Constitution (131st Amendment) Bill, 2026 that was defeated in the Lok Sabha proposed:
+a) A Lok Sabha ceiling of 850 with delimitation linked to women's reservation
+b) Abolition of the Rajya Sabha
+c) Simultaneous elections
+d) A national language
+= a
+> The 131st Amendment Bill proposed raising the Lok Sabha ceiling to 850 and linking delimitation to women's reservation. It failed to get the required special majority in the Lok Sabha in 2026.
+b: Abolishing the Rajya Sabha was not proposed.
+c: Simultaneous elections are covered by a separate bill (the 129th Amendment Bill) sent to a JPC.
+d: There was no national language proposal.
+
+## Constitution: special provisions and schedules
+? The Fifth Schedule of the Constitution deals with:
+a) Administration of Scheduled Areas and Scheduled Tribes in states other than Assam, Meghalaya, Tripura and Mizoram
+b) Tribal areas of the North-East
+c) Anti-defection
+d) Languages
+= a
+> The Fifth Schedule covers Scheduled Areas in states like AP, Odisha and Jharkhand, with Tribes Advisory Councils. The Sixth Schedule covers tribal areas of Assam, Meghalaya, Tripura and Mizoram.
+b: North-Eastern tribal areas are under the Sixth Schedule.
+c: Anti-defection is in the Tenth Schedule.
+d: Languages are in the Eighth Schedule.
+
+? Telugu was declared a classical language in:
+a) 2004
+b) 2008
+c) 2013
+d) 2024
+= b
+> Telugu and Kannada were declared classical languages in 2008. Tamil was the first (2004). In 2024 five more were added, taking the total to 11.
+a: 2004 was for Tamil.
+c: 2013 was for Malayalam.
+d: 2024 was for Marathi, Pali, Prakrit, Assamese and Bengali.
+
+? Which Article deals with the procedure to amend the Constitution?
+a) Article 352
+b) Article 368
+c) Article 370
+d) Article 13
+= b
+> Article 368 sets out the amendment procedure: simple majority for some provisions (outside Article 368), special majority for most, and special majority plus ratification by half the states for federal provisions.
+a: Article 352 is about National Emergency.
+c: Article 370 gave special status to J&K, made inoperative in 2019.
+d: Article 13 makes laws violating Fundamental Rights void.
+
+? The 101st Amendment (2016) is associated with:
+a) GST
+b) EWS reservation
+c) Anti-defection
+d) National Judicial Appointments Commission
+= a
+> The 101st Amendment introduced the Goods and Services Tax, added Articles 246A, 269A and 279A (GST Council). GST began on 1 July 2017.
+b: EWS reservation came through the 103rd Amendment (2019).
+c: Anti-defection came through the 52nd Amendment (1985).
+d: NJAC came through the 99th Amendment (2014), struck down in 2015.
+
+? Which Article prohibits employment of children below 14 in factories, mines and hazardous jobs?
+a) Article 23
+b) Article 24
+c) Article 21A
+d) Article 39(f)
+= b
+> Article 24 bans child labour in factories, mines and hazardous work. Article 23 bans trafficking and forced labour.
+a: Article 23 is about human trafficking and begar.
+c: Article 21A is the right to education.
+d: Article 39(f) is a Directive Principle on children's development.
+
+? The concept of "procedure established by law" in Article 21 was taken from the Constitution of:
+a) USA
+b) Japan
+c) UK
+d) Germany
+= b
+> "Procedure established by law" came from the Japanese Constitution. After Maneka Gandhi (1978), the Supreme Court read in a "due process" element (fair, just and reasonable).
+a: The USA uses "due process of law".
+c: The UK has no written constitution with this phrase.
+d: Germany gave the idea of suspending Fundamental Rights during emergency.
+
+? Which emergency has never been declared in India?
+a) National Emergency
+b) President's Rule
+c) Financial Emergency
+d) None of these; all have been declared
+= c
+> Financial Emergency under Article 360 has never been declared. National Emergency was declared in 1962, 1971 and 1975; President's Rule has been used over 100 times.
+a: National Emergency has been declared three times.
+b: President's Rule has been imposed many times.
+d: Financial Emergency has never been declared, so this is wrong.
+
+? A national emergency on the ground of "internal disturbance" was replaced with "armed rebellion" by the:
+a) 42nd Amendment
+b) 44th Amendment
+c) 38th Amendment
+d) 59th Amendment
+= b
+> The 44th Amendment (1978) replaced "internal disturbance" with "armed rebellion" and required the Cabinet's written advice before the President declares an emergency.
+a: The 42nd Amendment strengthened the Centre and was partly reversed by the 44th.
+c: The 38th Amendment made the emergency declaration non-justiciable.
+d: The 59th Amendment dealt with emergency in Punjab.
+
+? Which body recommends the grant of central share of taxes and grants-in-aid to states?
+a) NITI Aayog
+b) Finance Commission
+c) GST Council
+d) Inter-State Council
+= b
+> The Finance Commission under Article 280 recommends tax devolution and grants-in-aid under Article 275. NITI Aayog does not allocate funds to states by formula.
+a: NITI Aayog is a policy think tank.
+c: The GST Council decides GST rates and rules.
+d: The Inter-State Council discusses Centre-State issues.
+
+? The GST Council is chaired by:
+a) The Prime Minister
+b) The Union Finance Minister
+c) The RBI Governor
+d) The President
+= b
+> Under Article 279A, the Union Finance Minister chairs the GST Council, with state finance ministers as members. GST 2.0, with mainly two slabs (5% and 18%), took effect on 22 September 2025.
+a: The PM does not chair it.
+c: The RBI Governor is not a member.
+d: The President has no role in it.
+
+? The National Judicial Appointments Commission was struck down by the Supreme Court in:
+a) 2014
+b) 2015
+c) 2017
+d) 2019
+= b
+> The Supreme Court struck down the 99th Amendment and the NJAC Act in October 2015 (Fourth Judges case), restoring the collegium system.
+a: 2014 is when the NJAC law was passed.
+c: 2017 is not the year.
+d: 2019 is not the year.
+
+? Which of the following is NOT one of the six Fundamental Rights at present?
+a) Right to equality
+b) Right to freedom of religion
+c) Right to property
+d) Cultural and educational rights
+= c
+> There are six Fundamental Rights: equality, freedom, against exploitation, freedom of religion, cultural and educational rights, and constitutional remedies. Property is now a legal right under Article 300A.
+a: Right to equality is a Fundamental Right (Articles 14-18).
+b: Freedom of religion is a Fundamental Right (Articles 25-28).
+d: Cultural and educational rights are Fundamental Rights (Articles 29-30).
+
+? Who called Article 32 the "heart and soul" of the Constitution?
+a) Jawaharlal Nehru
+b) B.R. Ambedkar
+c) Rajendra Prasad
+d) Sardar Patel
+= b
+> Ambedkar called Article 32 (right to constitutional remedies) the heart and soul of the Constitution, because it makes all other rights enforceable.
+a: Nehru did not use this phrase for Article 32.
+c: Rajendra Prasad did not use this phrase.
+d: Patel did not use this phrase.
+
+? The Union Public Service Commission submits its annual report to:
+a) The Prime Minister
+b) The President
+c) Parliament directly
+d) The Chief Justice
+= b
+> Under Article 323, the UPSC submits its annual report to the President, who places it before Parliament. A State PSC reports to the Governor.
+a: The PM does not receive it directly.
+c: Parliament gets it through the President.
+d: The Chief Justice has no role.
+
+? How many members does the Andhra Pradesh Legislative Assembly have?
+a) 175
+b) 119
+c) 294
+d) 225
+= a
+> After 2014, AP's assembly has 175 elected members. Undivided AP had 294, and Telangana has 119.
+b: 119 is Telangana's assembly strength.
+c: 294 was the undivided AP figure.
+d: 225 is the AP Reorganisation Act's proposed future strength after delimitation, not the present number.
+
+? India's Union Territories with legislatures are:
+a) Delhi, Puducherry, Jammu and Kashmir
+b) Delhi, Chandigarh, Ladakh
+c) Puducherry, Lakshadweep, Ladakh
+d) Delhi, Daman and Diu, Andaman and Nicobar
+= a
+> Delhi (Article 239AA), Puducherry (Article 239A) and Jammu and Kashmir (J&K Reorganisation Act, 2019) have legislatures. Ladakh has none.
+b: Chandigarh and Ladakh have no legislature.
+c: Lakshadweep and Ladakh have no legislature.
+d: Daman and Diu and Andaman and Nicobar have no legislature.
+
+? The office of the Lokayukta was first created in India by:
+a) Maharashtra
+b) Odisha
+c) Andhra Pradesh
+d) Karnataka
+= a
+> Maharashtra set up the first Lokayukta in 1971 (Odisha passed a law in 1970 but it came into force later). The idea came from the first ARC (1966).
+b: Odisha's Act came first on paper, but the institution started later.
+c: AP set up its Lokayukta in 1983.
+d: Karnataka set up its Lokayukta in 1984.
+
+? Which Article provides that the executive power of every state shall be so exercised as to ensure compliance with laws made by Parliament?
+a) Article 256
+b) Article 257
+c) Article 262
+d) Article 263
+= a
+> Article 256 obliges states to comply with Union laws, and the Union may give directions for this. Article 257 deals with Union control in certain matters.
+b: Article 257 is about Union control over states in certain cases (such as railways, communications).
+c: Article 262 is about inter-state water disputes.
+d: Article 263 is about the Inter-State Council.
+
+? The Krishna Water Disputes Tribunal-II, relevant to AP, was headed by:
+a) Justice Brijesh Kumar
+b) Justice R.S. Bachawat
+c) Justice J.M. Panchal
+d) Justice N.P. Singh
+= a
+> KWDT-II, headed by Justice Brijesh Kumar, gave its award in 2010 and further report in 2013; after 2014 it was asked to divide AP's share between AP and Telangana. KWDT-I was headed by R.S. Bachawat.
+b: Justice Bachawat headed KWDT-I (award 1973/76).
+c: Justice Panchal headed the Mahadayi tribunal.
+d: Justice N.P. Singh headed the Cauvery tribunal.
+
+? The concept of "constitutional morality" in India is associated with which judgement on Section 377?
+a) Navtej Singh Johar (2018)
+b) Shayara Bano (2017)
+c) Indra Sawhney (1992)
+d) Vishaka (1997)
+= a
+> In Navtej Singh Johar (2018), the Supreme Court decriminalised consensual same-sex relations and stressed constitutional morality over social morality.
+b: Shayara Bano struck down instant triple talaq.
+c: Indra Sawhney upheld OBC reservation with a 50% cap and creamy layer.
+d: Vishaka laid down guidelines on sexual harassment at the workplace.
+
+? Which judgement set the 50% ceiling on reservations?
+a) Indra Sawhney
+b) M. Nagaraj
+c) Champakam Dorairajan
+d) Ashoka Kumar Thakur
+= a
+> Indra Sawhney (1992) upheld 27% OBC reservation, excluded the creamy layer and capped reservations at 50% except in extraordinary cases. The EWS quota (2019) was upheld in 2022 despite crossing 50%.
+b: M. Nagaraj (2006) dealt with reservation in promotions.
+c: Champakam Dorairajan (1951) led to the First Amendment.
+d: Ashoka Kumar Thakur (2008) upheld OBC quota in higher education.
+
+? The Kihoto Hollohan case (1992) dealt with:
+a) Anti-defection law
+b) Basic structure
+c) President's Rule
+d) Reservation
+= a
+> Kihoto Hollohan upheld the Tenth Schedule, but said the Speaker's decisions on disqualification are subject to judicial review.
+b: Basic structure came from Kesavananda Bharati.
+c: President's Rule was the subject of S.R. Bommai.
+d: Reservation was the subject of Indra Sawhney.
+
+? The Protection of Human Rights Act, which set up the NHRC, was passed in:
+a) 1990
+b) 1993
+c) 2000
+d) 2005
+= b
+> The Protection of Human Rights Act, 1993 created the NHRC and state human rights commissions. The NHRC chairperson is a former CJI or Supreme Court judge.
+a: 1990 is the NCW Act.
+c: 2000 is the IT Act.
+d: 2005 is the RTI Act.
+
+## More on Parliament and states
+? The Speaker of the Lok Sabha addresses his resignation letter to:
+a) The President
+b) The Deputy Speaker
+c) The Prime Minister
+d) The Chief Justice of India
+= b
+> Under Article 94, the Speaker resigns by writing to the Deputy Speaker, and the Deputy Speaker writes to the Speaker. The Speaker continues in office until just before the first meeting of a new Lok Sabha.
+a: The President does not receive the Speaker's resignation.
+c: The PM has no role.
+d: The CJI has no role.
+
+? A bill passed by the state legislature can be reserved by the Governor for the President's consideration under:
+a) Article 200
+b) Article 201
+c) Article 213
+d) Article 254
+= a
+> Article 200 lets the Governor assent, withhold assent, return the bill or reserve it for the President. Article 201 sets out what the President does with a reserved bill.
+b: Article 201 deals with the President's action after reservation.
+c: Article 213 is the Governor's ordinance power.
+d: Article 254 deals with conflict between Union and state laws on Concurrent List subjects.
+
+? Who presides over the Rajya Sabha?
+a) The Prime Minister
+b) The Vice-President as ex officio Chairman
+c) The Speaker
+d) The senior-most member
+= b
+> Under Article 89, the Vice-President is ex officio Chairman of the Rajya Sabha. A Deputy Chairman is elected from among its members.
+a: The PM leads the government, not the House.
+c: The Speaker presides over the Lok Sabha.
+d: The senior-most member does not preside, except as pro tem in some situations.
+
+? Which list of the Seventh Schedule contains "police" and "public order"?
+a) Union List
+b) State List
+c) Concurrent List
+d) Residuary
+= b
+> Public order and police are in the State List (entries 1 and 2). Criminal law and criminal procedure are in the Concurrent List.
+a: The Union List has defence, foreign affairs and others.
+c: The Concurrent List has criminal law, forests and education, but not police.
+d: Residuary powers lie with Parliament under Article 248 for matters in no list.
+
+? Education was moved from the State List to the Concurrent List by the:
+a) 42nd Amendment
+b) 44th Amendment
+c) 73rd Amendment
+d) 86th Amendment
+= a
+> The 42nd Amendment (1976) moved five subjects to the Concurrent List: education, forests, weights and measures, protection of wild animals and birds, and administration of justice (except Supreme Court and High Courts).
+b: The 44th Amendment did not move these subjects.
+c: The 73rd Amendment dealt with panchayats.
+d: The 86th Amendment made education a Fundamental Right.
+
+? The Chief Minister of a state is appointed by:
+a) The President
+b) The Governor
+c) The Speaker of the Legislative Assembly
+d) The Chief Justice of the High Court
+= b
+> Under Article 164, the Governor appoints the Chief Minister, usually the leader of the majority party or coalition in the Assembly. Other ministers are appointed on the CM's advice.
+a: The President appoints the Prime Minister, not CMs.
+c: The Speaker has no role in appointing the CM.
+d: The Chief Justice of the High Court administers oaths in some cases but does not appoint.
