@@ -1,0 +1,1110 @@
+## Earth and universe
+? Which planet is known as the "Red Planet"?
+a) Venus
+b) Mars
+c) Jupiter
+d) Mercury
+= b
+> Mars looks red because its surface has iron oxide (rust). India's Mangalyaan reached Mars orbit in 2014 on its first attempt.
+a: Venus is the hottest planet, called Earth's twin.
+c: Jupiter is the largest planet, with the Great Red Spot, but it is not the Red Planet.
+d: Mercury is the smallest and closest to the Sun.
+
+? The Earth is closest to the Sun (perihelion) around:
+a) 3 January
+b) 21 March
+c) 4 July
+d) 22 December
+= a
+> Earth reaches perihelion (about 147 million km) around 3 January and aphelion (about 152 million km) around 4 July. Seasons are caused by the axial tilt, not distance.
+b: 21 March is the vernal equinox.
+c: 4 July is aphelion, the farthest point.
+d: 22 December is the winter solstice in the Northern Hemisphere.
+
+? Indian Standard Time is based on which longitude?
+a) 75° E
+b) 82.5° E
+c) 90° E
+d) 68° E
+= b
+> IST is based on 82.5° E, which passes near Mirzapur (UP) and through five states including Andhra Pradesh. IST is 5 hours 30 minutes ahead of GMT.
+a: 75° E is not the standard meridian.
+c: 90° E is used by Bangladesh's time zone, not IST.
+d: 68° E is near India's western limit.
+
+? The Tropic of Cancer does NOT pass through which state?
+a) Gujarat
+b) Odisha
+c) Jharkhand
+d) Mizoram
+= b
+> The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Odisha lies south of it.
+a: Gujarat is on the Tropic of Cancer.
+c: Jharkhand is on it (near Ranchi).
+d: Mizoram is on it.
+
+? Which layer of the atmosphere contains the ozone layer?
+a) Troposphere
+b) Stratosphere
+c) Mesosphere
+d) Thermosphere
+= b
+> Most ozone is in the stratosphere, about 15-35 km up, where it absorbs harmful UV rays. Jet aircraft often fly in the lower stratosphere.
+a: The troposphere is where weather happens.
+c: The mesosphere is the coldest layer, where meteors burn.
+d: The thermosphere contains the ionosphere.
+
+? The "shadow zone" of seismic waves occurs between:
+a) 0° and 45°
+b) 105° and 145° from the epicentre
+c) 45° and 90°
+d) 160° and 180°
+= b
+> Between about 105° and 145° from the epicentre, neither P nor S waves arrive directly. S waves do not pass through the liquid outer core, proving it is liquid.
+a: Waves are recorded near the epicentre.
+c: Both waves are recorded in this range.
+d: P waves are recorded beyond 145°.
+
+? Continental drift theory was proposed by:
+a) Alfred Wegener
+b) Harry Hess
+c) Arthur Holmes
+d) W.M. Davis
+= a
+> Alfred Wegener proposed continental drift in 1912, saying all continents formed one landmass, Pangaea, surrounded by Panthalassa.
+b: Hess proposed sea-floor spreading (1960s).
+c: Holmes proposed convection currents in the mantle.
+d: Davis proposed the cycle of erosion.
+
+? Which type of plate boundary forms the Himalayas?
+a) Divergent
+b) Convergent (continent-continent)
+c) Transform
+d) Ocean-ocean divergent
+= b
+> The Himalayas formed when the Indian Plate collided with the Eurasian Plate, a continent-continent convergent boundary. They are still rising.
+a: Divergent boundaries form mid-ocean ridges and rift valleys.
+c: Transform boundaries form faults like the San Andreas.
+d: Ocean-ocean divergence forms ridges, not fold mountains.
+
+## Climate and weather
+? Which wind is called the "doctor" in Western Australia?
+a) Fremantle Doctor
+b) Harmattan
+c) Chinook
+d) Foehn
+= a
+> The Fremantle Doctor is a cool sea breeze that relieves summer heat in Perth. The Harmattan in West Africa is also called "doctor" locally.
+b: The Harmattan is a dry wind of West Africa, sometimes called "doctor" there, not in Western Australia.
+c: The Chinook is a warm wind on the Rockies' eastern slopes, called "snow eater".
+d: The Foehn is a warm dry wind in the Alps.
+
+? Western disturbances that bring winter rain to north India originate over:
+a) The Bay of Bengal
+b) The Mediterranean region
+c) The Arabian Sea
+d) The Pacific Ocean
+= b
+> Western disturbances are extra-tropical lows from the Mediterranean, carried east by the westerly jet. They bring winter rain and snow good for rabi crops.
+a: The Bay of Bengal produces cyclones and monsoon depressions.
+c: The Arabian Sea branch is part of the south-west monsoon.
+d: The Pacific gives typhoons.
+
+? Which part of India receives rain from the north-east monsoon (October-December)?
+a) Punjab
+b) Tamil Nadu and south coastal Andhra Pradesh
+c) Rajasthan
+d) Gujarat
+= b
+> The retreating (north-east) monsoon brings most of Tamil Nadu's rain and a good share of rain to south coastal AP and Rayalaseema, often with Bay of Bengal cyclones.
+a: Punjab gets western disturbances in winter.
+c: Rajasthan is dry in this season.
+d: Gujarat is dry in this season.
+
+? Which is the driest district of Andhra Pradesh?
+a) Anantapur
+b) Srikakulam
+c) East Godavari
+d) Krishna
+= a
+> Anantapur (Ananthapuramu) gets about 550 mm of rain a year, among the lowest in India outside Rajasthan, as it is in a rain-shadow area.
+b: Srikakulam gets over 1,000 mm.
+c: East Godavari gets over 1,000 mm.
+d: Krishna gets around 1,000 mm.
+
+? El Nino refers to:
+a) Unusual warming of the central and eastern Pacific Ocean
+b) Cooling of the Indian Ocean
+c) A cyclone in the Bay of Bengal
+d) A wind in the Sahara
+= a
+> El Nino is an unusual warming of the central and eastern equatorial Pacific. It often weakens the Indian monsoon. La Nina is the cooling phase.
+b: Indian Ocean temperature differences are the Indian Ocean Dipole.
+c: Bay of Bengal cyclones are separate events.
+d: Sahara winds include the Sirocco and Harmattan.
+
+? A positive Indian Ocean Dipole (IOD) generally:
+a) Helps the Indian monsoon
+b) Weakens the Indian monsoon
+c) Causes snow in Kerala
+d) Has no link with India
+= a
+> A positive IOD (warmer western Indian Ocean) usually boosts monsoon rain in India and can offset El Nino.
+b: A negative IOD tends to weaken the monsoon.
+c: Snow in Kerala is not linked.
+d: The IOD clearly affects India's rain.
+
+? Which cyclone hit Visakhapatnam in October 2014?
+a) Phailin
+b) Hudhud
+c) Titli
+d) Fani
+= b
+> Very severe cyclone Hudhud struck Visakhapatnam on 12 October 2014, causing heavy damage.
+a: Phailin hit Odisha in 2013.
+c: Titli hit Srikakulam and Odisha in 2018.
+d: Fani hit Odisha in 2019.
+
+? Cyclones in the north Indian Ocean are named by:
+a) IMD alone
+b) A WMO/ESCAP panel of 13 countries
+c) NASA
+d) The UN Secretary-General
+= b
+> The WMO/ESCAP Panel on Tropical Cyclones, with 13 member countries, prepares the list; IMD in New Delhi is the regional centre that assigns names.
+a: IMD assigns names from the agreed list but does not choose them alone.
+c: NASA does not name these cyclones.
+d: The UN Secretary-General has no role.
+
+? According to Koppen, much of coastal Andhra Pradesh has which climate?
+a) Aw (tropical savanna)
+b) Cwg
+c) BWhw
+d) Dfc
+= a
+> Coastal AP has a tropical savanna (Aw) climate with a dry winter. Rayalaseema's interior is semi-arid (BShw).
+b: Cwg covers parts of the north Indian plains.
+c: BWhw is hot desert (western Rajasthan).
+d: Dfc is a cold climate not found in India.
+
+## Indian physiography
+? The highest peak in peninsular India is:
+a) Anamudi
+b) Doddabetta
+c) Mahendragiri
+d) Arma Konda
+= a
+> Anamudi (2,695 m) in the Anaimalai hills, Kerala, is the highest peak of peninsular India. Arma Konda (about 1,680 m) is the highest in the Eastern Ghats, in AP.
+b: Doddabetta (2,637 m) is the highest in the Nilgiris.
+c: Mahendragiri is in the Eastern Ghats of Odisha.
+d: Arma Konda is the highest in AP and the Eastern Ghats, not in the peninsula.
+
+? India's coastline length as per the 2024 re-measurement is about:
+a) 7,516 km
+b) 11,098 km
+c) 9,500 km
+d) 15,200 km
+= b
+> A new method measured India's coastline as 11,098 km (2023-24), up from 7,516 km. Gujarat has the longest coast, followed by Tamil Nadu and Andhra Pradesh.
+a: 7,516 km was the old figure.
+c: 9,500 km is not correct.
+d: About 15,200 km is India's land boundary.
+
+? The Eastern Ghats are cut through by which rivers in Andhra Pradesh?
+a) Godavari and Krishna
+b) Narmada and Tapi
+c) Ganga and Yamuna
+d) Kaveri and Vaigai
+= a
+> The Eastern Ghats are discontinuous, broken by east-flowing rivers like the Godavari and Krishna, which form large deltas in AP.
+b: Narmada and Tapi flow west through rift valleys.
+c: Ganga and Yamuna are northern rivers.
+d: Kaveri and Vaigai are in Tamil Nadu.
+
+? The Northern Circars plain is the coastal plain of:
+a) Andhra Pradesh and Odisha
+b) Gujarat
+c) Kerala
+d) Tamil Nadu
+= a
+> The northern part of the east coast (from Odisha to the Krishna delta in AP) is called the Northern Circars. The Coromandel Coast lies to the south.
+b: Gujarat's coast is the Kathiawar/Kutch coast.
+c: Kerala's coast is the Malabar coast.
+d: Tamil Nadu's coast is the Coromandel coast.
+
+? Kolleru Lake lies between the deltas of:
+a) Godavari and Krishna
+b) Krishna and Pennar
+c) Mahanadi and Godavari
+d) Kaveri and Pennar
+= a
+> Kolleru is one of India's largest freshwater lakes, between the Godavari and Krishna deltas in Eluru and Krishna districts. It is a Ramsar site (2002) and bird sanctuary.
+b: The Krishna-Pennar region has no such lake.
+c: Chilika lies near the Mahanadi delta.
+d: Pulicat is near the Tamil Nadu border, not between Kaveri and Pennar.
+
+? Pulicat Lake, India's second largest brackish water lagoon, is shared by:
+a) Andhra Pradesh and Tamil Nadu
+b) Odisha and AP
+c) Kerala and Tamil Nadu
+d) Karnataka and Goa
+= a
+> Pulicat lies on the AP-Tamil Nadu border; Sriharikota island separates it from the Bay of Bengal. Chilika in Odisha is the largest.
+b: Odisha-AP have no shared lagoon like this.
+c: Kerala and Tamil Nadu do not share it.
+d: Karnataka and Goa do not share it.
+
+? Which pass connects Sikkim with Tibet?
+a) Nathu La
+b) Shipki La
+c) Zoji La
+d) Rohtang
+= a
+> Nathu La in Sikkim connects India with Tibet and is used for border trade and the Kailash Mansarovar Yatra.
+b: Shipki La is in Himachal Pradesh.
+c: Zoji La connects Srinagar and Leh.
+d: Rohtang is in Himachal Pradesh, linking Kullu and Lahaul.
+
+? India's only active volcano is on:
+a) Barren Island
+b) Narcondam Island
+c) Car Nicobar
+d) Lakshadweep
+= a
+> Barren Island in the Andaman Sea is India's only confirmed active volcano. Narcondam is dormant.
+b: Narcondam is dormant.
+c: Car Nicobar has no active volcano.
+d: Lakshadweep is made of coral islands.
+
+## Rivers and drainage
+? The longest river of peninsular India is:
+a) Krishna
+b) Godavari
+c) Narmada
+d) Kaveri
+= b
+> The Godavari, about 1,465 km long, rises at Trimbakeshwar (Nashik) and enters the Bay of Bengal in AP. It is called Dakshin Ganga.
+a: The Krishna is the second longest (about 1,400 km).
+c: The Narmada is the longest west-flowing river.
+d: The Kaveri is shorter (about 800 km).
+
+? The Krishna river rises at:
+a) Mahabaleshwar
+b) Trimbakeshwar
+c) Amarkantak
+d) Talakaveri
+= a
+> The Krishna rises near Mahabaleshwar in Maharashtra and flows through Karnataka, Telangana and AP. Its tributaries include the Tungabhadra and Bhima.
+b: Trimbakeshwar is the source of the Godavari.
+c: Amarkantak is the source of the Narmada and Son.
+d: Talakaveri is the source of the Kaveri.
+
+? Which river flows through a rift valley?
+a) Godavari
+b) Narmada
+c) Krishna
+d) Mahanadi
+= b
+> The Narmada flows west through a rift valley between the Vindhya and Satpura ranges. It forms estuaries, not deltas.
+a: The Godavari flows east through a normal valley.
+c: The Krishna flows east.
+d: The Mahanadi flows east.
+
+? The Tungabhadra is a tributary of:
+a) Godavari
+b) Krishna
+c) Pennar
+d) Kaveri
+= b
+> The Tungabhadra, formed by the Tunga and Bhadra at Kudli (Karnataka), joins the Krishna near Kurnool (Alampur/Sangameswaram area).
+a: The Godavari's tributaries include Pranahita, Indravati and Sabari.
+c: The Pennar is a separate river in AP.
+d: The Kaveri's tributaries include the Kabini and Hemavati.
+
+? Which of the following is a tributary of the Godavari?
+a) Bhima
+b) Indravati
+c) Hemavati
+d) Tunga
+= b
+> The Indravati (from Odisha via Chhattisgarh) joins the Godavari. Other tributaries include the Manjira, Pranahita, Sabari and Purna.
+a: The Bhima joins the Krishna.
+c: The Hemavati joins the Kaveri.
+d: The Tunga forms the Tungabhadra, a Krishna tributary.
+
+? Srisailam dam is built across the river:
+a) Godavari
+b) Krishna
+c) Pennar
+d) Tungabhadra
+= b
+> Srisailam dam is on the Krishna in Nandyal district (AP), on the AP-Telangana border. Nagarjuna Sagar is downstream on the Krishna.
+a: Godavari projects include Polavaram and Dowleswaram.
+c: Pennar projects include Somasila.
+d: The Tungabhadra dam is at Hospet, Karnataka.
+
+? The Pennar river rises in:
+a) Nandi Hills, Karnataka
+b) Western Ghats
+c) Eastern Ghats in Odisha
+d) Amarkantak
+= a
+> The Pennar (Penna) rises in the Nandi Hills (Chikkaballapur, Karnataka), flows through Anantapur, Kadapa and Nellore, and enters the Bay of Bengal.
+b: It does not rise in the Western Ghats.
+c: It does not rise in Odisha.
+d: Amarkantak is the source of the Narmada.
+
+? The Indus Waters Treaty (1960) between India and Pakistan was brokered by:
+a) The World Bank
+b) The UN
+c) The IMF
+d) The USA
+= a
+> The World Bank brokered the Indus Waters Treaty in 1960. India got the eastern rivers (Ravi, Beas, Sutlej) and Pakistan the western rivers. India put the treaty in abeyance in April 2025 after the Pahalgam attack.
+b: The UN did not broker it.
+c: The IMF did not broker it.
+d: The USA did not broker it.
+
+? The Ganga Water Treaty between India and Bangladesh, which lapsed in December 2026, was signed in:
+a) 1977
+b) 1996
+c) 2011
+d) 2015
+= b
+> The 30-year Ganga Water Treaty was signed on 12 December 1996 and covered sharing at Farakka. It lapsed on 12 December 2026 without renewal.
+a: 1977 saw a short-term agreement.
+c: 2011 saw the Teesta deal that was not signed.
+d: 2015 saw the Land Boundary Agreement.
+
+## Soils, vegetation and resources
+? Black soil (regur) is best suited for:
+a) Tea
+b) Cotton
+c) Rice
+d) Coffee
+= b
+> Black soil, formed from Deccan basalt, holds moisture well and is rich in lime and magnesium, ideal for cotton. It is found in Maharashtra, Gujarat, MP and parts of AP (Kurnool).
+a: Tea needs acidic, well-drained hill soils.
+c: Rice grows best in alluvial and clayey soils.
+d: Coffee needs well-drained hill soils.
+
+? Which soil covers the largest area in Andhra Pradesh?
+a) Red soil
+b) Black soil
+c) Alluvial soil
+d) Laterite soil
+= a
+> Red soils cover most of AP, especially Rayalaseema and interior districts. Black soils are in parts of Kurnool and Guntur; alluvial soils in the deltas.
+b: Black soil is second.
+c: Alluvial soil is limited to deltas.
+d: Laterite is found in small patches.
+
+? Mangampet in Andhra Pradesh is famous for deposits of:
+a) Barytes
+b) Mica
+c) Bauxite
+d) Coal
+= a
+> Mangampet in Annamayya (earlier Kadapa) district has one of the world's largest barytes deposits, used in drilling mud for oil wells.
+b: Mica is found in Nellore (Gudur).
+c: Bauxite is found in the Eastern Ghats of Visakhapatnam region.
+d: Coal is not mined at Mangampet.
+
+? Tummalapalle in Kadapa district is known for:
+a) Uranium
+b) Diamonds
+c) Gold
+d) Limestone only
+= a
+> Tummalapalle has one of the largest uranium reserves in the world (low grade). UCIL runs a mine and processing plant there.
+b: Diamonds are associated with Wajrakarur and the Krishna valley.
+c: Gold is mined at Hutti (Karnataka); AP has small finds at Ramagiri.
+d: Kadapa has limestone, but Tummalapalle is known for uranium.
+
+? Which state has the largest forest cover by area (ISFR 2023)?
+a) Arunachal Pradesh
+b) Madhya Pradesh
+c) Odisha
+d) Chhattisgarh
+= b
+> Madhya Pradesh has the largest forest cover by area, followed by Arunachal Pradesh and Chhattisgarh. By percentage, Mizoram and Lakshadweep lead.
+a: Arunachal is second.
+c: Odisha is fourth.
+d: Chhattisgarh is third.
+
+? India's forest and tree cover together as per ISFR 2023 is about:
+a) 21.76%
+b) 25.17%
+c) 33%
+d) 18%
+= b
+> ISFR 2023 put forest cover at 21.76% and forest plus tree cover at 25.17% of India's area. The National Forest Policy target is 33%.
+a: 21.76% is forest cover alone.
+c: 33% is the policy target.
+d: 18% is too low.
+
+? Red sanders, an endemic tree, is found mainly in:
+a) Seshachalam hills of AP
+b) Western Ghats of Kerala
+c) Aravalli hills
+d) Sundarbans
+= a
+> Red sanders (Pterocarpus santalinus) grows naturally only in the southern Eastern Ghats of AP (Seshachalam, Lankamala, Palakonda). It is listed as Endangered by IUCN and smuggled for its red wood.
+b: It is not native to Kerala.
+c: It does not grow in the Aravallis.
+d: The Sundarbans have mangroves.
+
+? Coringa Wildlife Sanctuary in AP is famous for:
+a) Mangrove forests
+b) Tigers
+c) Desert foxes
+d) Snow leopards
+= a
+> Coringa, in the Godavari estuary near Kakinada, has one of India's largest mangrove forests and is home to fishing cats and smooth-coated otters.
+b: Tigers are in Nagarjunasagar-Srisailam Tiger Reserve.
+c: Desert foxes are in Rajasthan and Gujarat.
+d: Snow leopards are in the Himalaya.
+
+? India's largest tiger reserve by area is:
+a) Jim Corbett
+b) Nagarjunasagar-Srisailam
+c) Sundarbans
+d) Bandipur
+= b
+> Nagarjunasagar-Srisailam Tiger Reserve in the Nallamala hills of AP is India's largest tiger reserve (about 3,700 sq km core and buffer).
+a: Jim Corbett (1936) is the oldest national park, not the largest reserve.
+c: The Sundarbans is large but smaller than NSTR.
+d: Bandipur is smaller.
+
+? Rollapadu Wildlife Sanctuary in Kurnool is known for:
+a) Great Indian Bustard
+b) Blackbuck only
+c) Flamingos
+d) Elephants
+= a
+> Rollapadu was set up to protect the Great Indian Bustard and the lesser florican. Blackbuck also live there, but the GIB is its main species.
+b: Blackbucks live there but are not its main feature.
+c: Flamingos come to Pulicat.
+d: Elephants are found in Koundinya sanctuary (Chittoor).
+
+? Koundinya Wildlife Sanctuary, the only elephant sanctuary in AP, is in:
+a) Chittoor
+b) Srikakulam
+c) Guntur
+d) Kurnool
+= a
+> Koundinya Wildlife Sanctuary in Chittoor district protects elephants that move between AP, Karnataka and Tamil Nadu.
+b: Srikakulam has Telineelapuram bird site.
+c: Guntur has Nagarjuna Sagar areas, not an elephant sanctuary.
+d: Kurnool has Rollapadu.
+
+? India's Ramsar sites reached 103 in October 2026. Which AP wetland is a Ramsar site?
+a) Kolleru Lake
+b) Pulicat Lake
+c) Coringa
+d) Pakhal Lake
+= a
+> Kolleru Lake, between the Godavari and Krishna deltas, was designated a Ramsar site in 2002.
+b: Pulicat is a bird sanctuary in AP, but AP's Ramsar site is Kolleru.
+c: Coringa is a wildlife sanctuary.
+d: Pakhal Lake is in Telangana.
+
+## Agriculture and economic geography
+? Which crop is grown in the kharif season?
+a) Wheat
+b) Rice
+c) Mustard
+d) Gram
+= b
+> Kharif crops (sown June-July, harvested September-October) include rice, cotton, maize, jowar and groundnut. Rabi crops are sown in winter.
+a: Wheat is a rabi crop.
+c: Mustard is a rabi crop.
+d: Gram is a rabi crop.
+
+? Which district of AP is known as the "Rice Bowl" of the state?
+a) East and West Godavari (Godavari delta)
+b) Anantapur
+c) Chittoor
+d) Prakasam
+= a
+> The Godavari delta districts (East and West Godavari and Konaseema) are called AP's rice bowl, with canal irrigation from the Dowleswaram barrage (Sir Arthur Cotton).
+b: Anantapur grows groundnut.
+c: Chittoor grows mangoes and groundnut.
+d: Prakasam grows tobacco and pulses.
+
+? Which barrage on the Godavari was built by Sir Arthur Cotton?
+a) Dowleswaram
+b) Prakasam
+c) Sunkesula
+d) Polavaram
+= a
+> Sir Arthur Cotton built the Dowleswaram anicut (1847-52) near Rajamahendravaram, turning the Godavari delta into a rich farming area.
+b: Prakasam Barrage is on the Krishna at Vijayawada.
+c: Sunkesula is on the Tungabhadra near Kurnool.
+d: Polavaram is a modern project.
+
+? Virginia tobacco in AP is mainly grown in:
+a) Prakasam and Guntur region
+b) Srikakulam
+c) Chittoor
+d) Anantapur
+= a
+> AP is a major producer of flue-cured Virginia tobacco, grown mainly in Prakasam, Guntur, West Godavari and Nellore. The Tobacco Board is at Guntur.
+b: Srikakulam grows rice and cashew.
+c: Chittoor grows mangoes and groundnut.
+d: Anantapur grows groundnut.
+
+? Which area of AP is famous for coffee grown by tribal farmers?
+a) Araku Valley
+b) Horsley Hills
+c) Tirumala
+d) Nallamala
+= a
+> Araku Valley in the Eastern Ghats (Alluri Sitarama Raju district) is known for organic coffee grown by tribal farmers. Araku coffee has a GI tag (2019).
+b: Horsley Hills is a hill station in Annamayya district.
+c: Tirumala is a pilgrimage centre.
+d: Nallamala is a forest and tiger reserve.
+
+? The Visakhapatnam Steel Plant is also called:
+a) Rashtriya Ispat Nigam Limited (RINL)
+b) SAIL Bhilai
+c) Tata Steel
+d) JSW Vijayanagar
+= a
+> Visakhapatnam Steel Plant (RINL) is India's first shore-based integrated steel plant. It got a revival package of Rs 11,440 crore in January 2025.
+b: Bhilai is a SAIL plant in Chhattisgarh.
+c: Tata Steel is at Jamshedpur.
+d: JSW Vijayanagar is in Karnataka.
+
+? Which oil refinery operates in Visakhapatnam?
+a) HPCL Visakh Refinery
+b) IOCL Panipat
+c) Reliance Jamnagar
+d) BPCL Kochi
+= a
+> HPCL's Visakh Refinery in Visakhapatnam is AP's main oil refinery.
+b: Panipat is in Haryana.
+c: Jamnagar is in Gujarat.
+d: Kochi is in Kerala.
+
+? The Krishna-Godavari (KG) basin is important for:
+a) Natural gas and oil
+b) Coal
+c) Iron ore
+d) Copper
+= a
+> The KG basin off the AP coast holds large natural gas reserves, including ONGC's deep-water fields and Reliance's KG-D6.
+b: Coal is mostly in Jharkhand, Odisha and Chhattisgarh.
+c: Iron ore is mostly in Odisha, Jharkhand and Karnataka.
+d: Copper is in Rajasthan and Jharkhand.
+
+? India's largest solar park in AP, located in Kurnool, has a capacity of:
+a) 1,000 MW
+b) 250 MW
+c) 5,000 MW
+d) 100 MW
+= a
+> The Kurnool Ultra Mega Solar Park at Panyam has a capacity of 1,000 MW. NP Kunta in Anantapur is another large solar park.
+b: 250 MW is too low.
+c: 5,000 MW is too high.
+d: 100 MW is too low.
+
+## Population and settlement
+? As per Census 2011, the sex ratio of India was:
+a) 933
+b) 940
+c) 943
+d) 950
+= c
+> India's sex ratio in 2011 was 943 females per 1,000 males (often quoted as 940 in provisional data). Kerala had the highest (1,084).
+a: 933 was the 2001 figure.
+b: 940 was the provisional 2011 figure, revised to 943.
+d: 950 is not correct.
+
+? The reference date for Census 2027 (for most of India) is:
+a) 1 March 2027
+b) 1 January 2027
+c) 1 October 2026
+d) 1 April 2027
+= a
+> The reference date is 00:00 hours of 1 March 2027 for most of India, and 1 October 2026 for snow-bound areas like Ladakh. It is India's first digital census and includes caste.
+b: 1 January 2027 is not the reference date.
+c: 1 October 2026 is only for snow-bound areas.
+d: 1 April 2027 is not the reference date.
+
+? Which is the most populous district in Andhra Pradesh as per the 2011 Census (pre-2022 districts)?
+a) East Godavari
+b) Anantapur
+c) Guntur
+d) Krishna
+= a
+> Undivided East Godavari had about 51.5 lakh people in 2011, the most in AP. Guntur was second.
+b: Anantapur was smaller.
+c: Guntur was second.
+d: Krishna was smaller.
+
+? Andhra Pradesh was reorganised into 26 districts in:
+a) April 2022
+b) June 2014
+c) November 2019
+d) January 2024
+= a
+> AP created 13 new districts on 4 April 2022, taking the total from 13 to 26.
+b: In June 2014 AP had 13 districts after bifurcation.
+c: November 2019 did not see a reorganisation.
+d: January 2024 did not see a reorganisation.
+
+? Demographic dividend refers to:
+a) A rise in the share of working-age population
+b) Higher death rate
+c) More elderly people
+d) Migration to cities
+= a
+> A demographic dividend comes when the working-age group (15-64) grows faster than dependants, which can boost growth if jobs and skills are available.
+b: A higher death rate is not the dividend.
+c: More elderly people means ageing, the opposite.
+d: Migration is a separate process.
+
+## World geography
+? Which is the largest ocean?
+a) Atlantic
+b) Pacific
+c) Indian
+d) Arctic
+= b
+> The Pacific is the largest and deepest ocean; the Mariana Trench (about 11 km) is in it.
+a: The Atlantic is second.
+c: The Indian is third.
+d: The Arctic is the smallest.
+
+? The Strait of Malacca connects:
+a) Indian Ocean and South China Sea
+b) Red Sea and Mediterranean
+c) Atlantic and Pacific
+d) Black Sea and Mediterranean
+= a
+> The Strait of Malacca, between Malaysia and Sumatra, links the Andaman Sea (Indian Ocean) to the South China Sea. It is one of the busiest shipping routes.
+b: The Suez Canal links the Red Sea and Mediterranean.
+c: The Panama Canal links the Atlantic and Pacific.
+d: The Bosporus and Dardanelles link the Black Sea and Mediterranean.
+
+? The Strait of Hormuz, which reopened in June 2026 after a war, connects:
+a) Persian Gulf and Gulf of Oman
+b) Red Sea and Gulf of Aden
+c) Arabian Sea and Bay of Bengal
+d) Caspian Sea and Black Sea
+= a
+> The Strait of Hormuz, between Iran and Oman, links the Persian Gulf to the Gulf of Oman and the Arabian Sea. About a fifth of world oil trade passes through it.
+b: The Bab-el-Mandeb links the Red Sea and Gulf of Aden.
+c: Palk Strait and others are near India, not Hormuz.
+d: The Caspian Sea is landlocked.
+
+? Which line separates India and China in the eastern sector?
+a) Radcliffe Line
+b) McMahon Line
+c) Durand Line
+d) Line of Control
+= b
+> The McMahon Line, drawn at the 1914 Simla Conference, is the boundary claimed by India in the east (Arunachal Pradesh). China does not accept it.
+a: The Radcliffe Line divides India and Pakistan/Bangladesh.
+c: The Durand Line divides Afghanistan and Pakistan.
+d: The LoC is between India and Pakistan in J&K.
+
+? Which is the largest hot desert in the world?
+a) Sahara
+b) Thar
+c) Gobi
+d) Kalahari
+= a
+> The Sahara in North Africa is the largest hot desert. Antarctica is the largest desert overall.
+b: The Thar is in India and Pakistan and much smaller.
+c: The Gobi is a cold desert.
+d: The Kalahari is smaller.
+
+? The "Ring of Fire" lies around which ocean?
+a) Atlantic
+b) Pacific
+c) Indian
+d) Southern
+= b
+> The Pacific Ring of Fire is a horseshoe of volcanoes and earthquake zones around the Pacific basin, caused by subduction.
+a: The Atlantic has the Mid-Atlantic Ridge but no Ring of Fire.
+c: The Indian Ocean has some volcanoes but not the Ring.
+d: The Southern Ocean is not the Ring.
+
+? Which current is a cold ocean current?
+a) Gulf Stream
+b) Kuroshio
+c) Humboldt (Peru) Current
+d) Agulhas
+= c
+> The Humboldt Current flows north along the west coast of South America, bringing cold water and rich fisheries. El Nino weakens it.
+a: The Gulf Stream is warm.
+b: The Kuroshio is warm.
+d: The Agulhas is warm.
+
+? COP31 on climate change in November 2026 was held at:
+a) Antalya, Turkiye
+b) Belem, Brazil
+c) Baku, Azerbaijan
+d) Dubai, UAE
+= a
+> COP31 was held in Antalya, Turkiye, in November 2026. It was the longest COP on record. COP30 was in Belem (2025), COP29 in Baku (2024) and COP28 in Dubai (2023).
+b: Belem hosted COP30.
+c: Baku hosted COP29.
+d: Dubai hosted COP28.
+
+## Environment and disasters
+? According to the new seismic map of 2025, the highest seismic zone in India is:
+a) Zone V
+b) Zone VI
+c) Zone IV
+d) Zone III
+= b
+> The BIS earthquake design code revised in 2025 added Zone VI for the most hazardous Himalayan areas. Earlier, Zone V was the highest.
+a: Zone V was the highest before 2025.
+c: Zone IV is a high but not the highest zone.
+d: Zone III is moderate.
+
+? Which AP city faced severe floods in September 2024 due to the Budameru rivulet?
+a) Vijayawada
+b) Visakhapatnam
+c) Tirupati
+d) Kurnool
+= a
+> Heavy rain and breaches in the Budameru flooded large parts of Vijayawada in early September 2024.
+b: Visakhapatnam was not the city flooded by the Budameru.
+c: Tirupati was not affected by the Budameru.
+d: Kurnool faced floods in 2009 from the Tungabhadra.
+
+? The Sendai Framework for Disaster Risk Reduction covers the period:
+a) 2005-2015
+b) 2015-2030
+c) 2020-2035
+d) 2010-2025
+= b
+> The Sendai Framework (2015-2030) has four priorities and seven targets. It replaced the Hyogo Framework (2005-2015).
+a: 2005-2015 was the Hyogo Framework.
+c: 2020-2035 is not correct.
+d: 2010-2025 is not correct.
+
+? The Coalition for Disaster Resilient Infrastructure (CDRI) was launched by India in:
+a) 2015
+b) 2019
+c) 2021
+d) 2023
+= b
+> India launched CDRI at the UN Climate Action Summit in September 2019; its secretariat is in New Delhi.
+a: 2015 saw the International Solar Alliance.
+c: 2021 saw Mission LiFE.
+d: 2023 saw the Global Biofuels Alliance.
+
+? The Great Indian Bustard is mainly threatened by:
+a) Collisions with power lines
+b) Ocean pollution
+c) Snow loss
+d) Coral bleaching
+= a
+> GIBs collide with overhead power lines in Rajasthan and Gujarat; the Supreme Court ordered lines to go underground in key areas. It is Critically Endangered.
+b: The GIB is a grassland bird.
+c: Snow loss affects Himalayan species.
+d: Coral bleaching affects reefs.
+
+? "Land degradation neutrality" by 2030 is a target under:
+a) UNCCD
+b) CBD
+c) CITES
+d) Ramsar
+= a
+> The UN Convention to Combat Desertification promotes land degradation neutrality. India aims to restore 26 million hectares by 2030. UNCCD COP17 was held in Mongolia in 2026.
+b: CBD deals with biodiversity.
+c: CITES regulates wildlife trade.
+d: Ramsar deals with wetlands.
+
+## Maps and locations
+? The Andaman and Nicobar Islands are separated by:
+a) Ten Degree Channel
+b) Eight Degree Channel
+c) Nine Degree Channel
+d) Palk Strait
+= a
+> The Ten Degree Channel separates the Andaman Islands from the Nicobar Islands.
+b: The Eight Degree Channel separates Minicoy (Lakshadweep) from the Maldives.
+c: The Nine Degree Channel separates Minicoy from the main Lakshadweep islands.
+d: The Palk Strait separates India and Sri Lanka.
+
+? Which Indian state shares a border with the maximum number of other states?
+a) Uttar Pradesh
+b) Madhya Pradesh
+c) Andhra Pradesh
+d) Assam
+= a
+> Uttar Pradesh borders eight states (Uttarakhand, Himachal, Haryana, Rajasthan, MP, Chhattisgarh, Jharkhand, Bihar) and Delhi.
+b: MP borders five states.
+c: AP borders five states.
+d: Assam borders seven states.
+
+? Andhra Pradesh shares its borders with which states?
+a) Odisha, Chhattisgarh, Telangana, Karnataka, Tamil Nadu
+b) Odisha, Telangana, Karnataka only
+c) Maharashtra, Telangana, Karnataka, Tamil Nadu
+d) Odisha, Chhattisgarh, Karnataka, Kerala
+= a
+> AP borders Odisha (north-east), Chhattisgarh (north, a short stretch), Telangana (north-west), Karnataka (west) and Tamil Nadu (south). It also surrounds Yanam (Puducherry).
+b: This misses Chhattisgarh and Tamil Nadu.
+c: AP does not border Maharashtra.
+d: AP does not border Kerala.
+
+? Yanam, a part of the UT of Puducherry, is located inside which AP district?
+a) East Godavari region (Kakinada/Konaseema)
+b) Nellore
+c) Srikakulam
+d) Krishna
+= a
+> Yanam lies on the Godavari near Kakinada, surrounded by AP's East Godavari region. It was a French enclave until 1954.
+b: Nellore does not contain Yanam.
+c: Srikakulam does not contain Yanam.
+d: Krishna does not contain Yanam.
+
+? Horsley Hills, a hill station of AP, is in:
+a) Annamayya district
+b) Visakhapatnam
+c) Kurnool
+d) Prakasam
+= a
+> Horsley Hills (about 1,265 m) is in Annamayya district (earlier Chittoor). It is named after W.D. Horsley, a British collector.
+b: Visakhapatnam region has Araku and Lambasingi.
+c: Kurnool has Belum caves.
+d: Prakasam has no major hill station.
+
+? Lambasingi in AP is known for:
+a) Snowfall-like low temperatures, called the "Kashmir of AP"
+b) Deserts
+c) Coral reefs
+d) Salt pans
+= a
+> Lambasingi in the Eastern Ghats (Alluri Sitarama Raju district) records near-zero temperatures in winter and is called the Kashmir of Andhra Pradesh.
+b: It has no desert.
+c: It is inland, with no coral reefs.
+d: It has no salt pans.
+
+? The Belum Caves, the second largest cave system in the Indian plains, are in:
+a) Nandyal district
+b) Visakhapatnam
+c) Kadapa
+d) Chittoor
+= a
+> Belum Caves (about 3.2 km long) are in Nandyal district (earlier Kurnool). Borra Caves are near Araku in the Eastern Ghats.
+b: Visakhapatnam region has Borra Caves.
+c: Kadapa has Gandikota, the "Grand Canyon of India".
+d: Chittoor has no major cave system.
+
+? Gandikota, called the "Grand Canyon of India", is formed by the river:
+a) Pennar
+b) Krishna
+c) Godavari
+d) Tungabhadra
+= a
+> Gandikota in Kadapa district has a gorge cut by the Pennar through the Erramala hills, with a historic fort.
+b: The Krishna does not form Gandikota.
+c: The Godavari does not form Gandikota.
+d: The Tungabhadra does not form Gandikota.
+
+? Which national waterway includes the Godavari and Krishna canals in AP?
+a) NW-1
+b) NW-4
+c) NW-2
+d) NW-3
+= b
+> National Waterway 4 covers the Kakinada-Puducherry canal and stretches of the Godavari and Krishna rivers.
+a: NW-1 is the Ganga (Haldia-Prayagraj).
+c: NW-2 is the Brahmaputra.
+d: NW-3 is the West Coast Canal in Kerala.
+
+? Which hill range in AP has the Tirumala temple?
+a) Seshachalam
+b) Nallamala
+c) Velikonda
+d) Horsley
+= a
+> Tirumala is in the Seshachalam hills, part of the Eastern Ghats in Tirupati district. The Seshachalam Biosphere Reserve was declared in 2010.
+b: Nallamala has Srisailam.
+c: Velikonda runs along the Nellore-Kadapa border.
+d: Horsley Hills is a separate hill station.
+
+? The "Dakshina Kashi" of AP, with the Srisailam Mallikarjuna temple, lies in which hills?
+a) Nallamala
+b) Seshachalam
+c) Erramala
+d) Palakonda
+= a
+> Srisailam, home to one of the 12 Jyotirlingas, lies in the Nallamala hills on the Krishna. It is also part of the Nagarjunasagar-Srisailam Tiger Reserve.
+b: Seshachalam has Tirumala.
+c: Erramala is in Kurnool-Kadapa area.
+d: Palakonda is in Kadapa.
+
+## More Indian geography
+? Which river is called the "Sorrow of Bihar"?
+a) Kosi
+b) Gandak
+c) Son
+d) Damodar
+= a
+> The Kosi changes its course often and causes severe floods in Bihar. The Damodar was called the "Sorrow of Bengal" before the DVC dams.
+b: The Gandak is a Ganga tributary, not the "sorrow".
+c: The Son is a southern tributary of the Ganga.
+d: The Damodar is the "Sorrow of Bengal".
+
+? The Palk Strait separates India from:
+a) Sri Lanka
+b) Maldives
+c) Myanmar
+d) Indonesia
+= a
+> The Palk Strait lies between Tamil Nadu and northern Sri Lanka. Adam's Bridge (Ram Setu) lies at its southern end.
+b: The Maldives are separated by the Eight Degree Channel.
+c: Myanmar is separated by the Coco Channel near the Andamans.
+d: Indonesia is separated by the Grand Channel near Great Nicobar.
+
+? Laterite soil is formed by:
+a) Intense leaching under high rainfall and temperature
+b) Wind deposits
+c) River deposits
+d) Glacial deposits
+= a
+> Laterite forms where heavy rain and heat leach away silica and lime, leaving iron and aluminium oxides. It is found in the Western Ghats, Eastern Ghats and the North-East.
+b: Wind deposits form arid or loess soils.
+c: River deposits form alluvial soils.
+d: Glacial deposits form moraines.
+
+? Which is the oldest mountain range in India?
+a) Aravallis
+b) Himalayas
+c) Western Ghats
+d) Satpura
+= a
+> The Aravallis are among the oldest fold mountains in the world, formed in the Precambrian era. Guru Shikhar (Mount Abu) is the highest point.
+b: The Himalayas are young fold mountains.
+c: The Western Ghats are the faulted edge of the plateau.
+d: The Satpuras are block mountains, younger than the Aravallis.
+
+? Which state is the largest producer of coal in India?
+a) Odisha
+b) Jharkhand
+c) Chhattisgarh
+d) West Bengal
+= a
+> Odisha is now the largest coal producer, with Chhattisgarh and Jharkhand close behind. Jharkhand has the largest reserves.
+b: Jharkhand has the largest reserves but not the top output.
+c: Chhattisgarh is among the top producers.
+d: West Bengal produces less.
+
+? Which Indian state has the longest coastline after the 2024 re-measurement?
+a) Gujarat
+b) Andhra Pradesh
+c) Tamil Nadu
+d) Maharashtra
+= a
+> Gujarat has the longest coastline (about 2,340 km). Tamil Nadu is second and Andhra Pradesh third (about 1,053 km).
+b: AP is third.
+c: Tamil Nadu is second.
+d: Maharashtra is lower in the list.
+
+? The term "Doab" refers to:
+a) Land between two rivers
+b) A mountain pass
+c) A type of soil
+d) A desert
+= a
+> A doab is the land between two converging rivers, such as the Ganga-Yamuna doab.
+b: A mountain pass is called la or ghat.
+c: It is not a type of soil.
+d: It is not a desert.
+
+? Which of the following lakes is a saltwater lake in Rajasthan?
+a) Sambhar
+b) Dal
+c) Wular
+d) Loktak
+= a
+> Sambhar is India's largest inland saltwater lake, in Rajasthan, and a Ramsar site.
+b: Dal is a freshwater lake in Srinagar.
+c: Wular is a large freshwater lake in Kashmir.
+d: Loktak is a freshwater lake in Manipur with floating phumdis.
+
+? Phumdis, floating vegetation masses, are found in:
+a) Loktak Lake
+b) Chilika Lake
+c) Vembanad Lake
+d) Kolleru Lake
+= a
+> Loktak Lake in Manipur has phumdis; the Keibul Lamjao National Park on them is the only floating national park in the world, home to the sangai deer.
+b: Chilika is a brackish lagoon.
+c: Vembanad is a backwater lake in Kerala.
+d: Kolleru is a freshwater lake in AP without phumdis.
+
+? Which grassland is found in the Western Ghats with shola forests?
+a) Montane grasslands
+b) Prairies
+c) Steppes
+d) Pampas
+= a
+> The Western Ghats and Nilgiris have shola forests mixed with montane grasslands, home to the Nilgiri tahr.
+b: Prairies are in North America.
+c: Steppes are in Eurasia.
+d: Pampas are in South America.
+
+? Which state is the largest producer of rubber in India?
+a) Kerala
+b) Karnataka
+c) Tamil Nadu
+d) Tripura
+= a
+> Kerala produces most of India's natural rubber. Tripura is the second largest producer.
+b: Karnataka produces less.
+c: Tamil Nadu produces less.
+d: Tripura is second.
+
+? Monazite sand, a source of thorium, is found mainly along the coasts of:
+a) Kerala, Tamil Nadu, Odisha and Andhra Pradesh
+b) Gujarat
+c) Maharashtra
+d) Goa
+= a
+> Monazite-bearing beach sands occur along the coasts of Kerala, Tamil Nadu, Odisha and AP. India has about a quarter of the world's thorium.
+b: Gujarat is not a main source.
+c: Maharashtra is not a main source.
+d: Goa is not a main source.
+
+? India's first offshore oil field was:
+a) Mumbai High
+b) Digboi
+c) Ankleshwar
+d) KG-D6
+= a
+> Mumbai High, discovered in 1974, was India's first major offshore oil field. Digboi (Assam) is India's oldest onshore field and refinery.
+b: Digboi is an onshore field.
+c: Ankleshwar is onshore in Gujarat.
+d: KG-D6 came much later (2000s).
+
+? Which state has the highest population density (2011)?
+a) Bihar
+b) West Bengal
+c) Kerala
+d) Uttar Pradesh
+= a
+> Bihar had the highest density, 1,106 persons per sq km, in 2011. Arunachal Pradesh had the lowest (17).
+b: West Bengal was second (1,028).
+c: Kerala was third (860).
+d: UP was lower (829).
+
+? The Hirakud dam is built on the river:
+a) Mahanadi
+b) Godavari
+c) Krishna
+d) Narmada
+= a
+> Hirakud dam on the Mahanadi in Odisha, completed in 1957, is one of the longest earthen dams in the world.
+b: The Godavari has Polavaram and others.
+c: The Krishna has Nagarjuna Sagar and Srisailam.
+d: The Narmada has Sardar Sarovar.
