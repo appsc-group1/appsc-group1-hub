@@ -668,3 +668,12 @@ main.cam-page{max-width:1060px}
 .pyq-ans p.pyq-key{background:#ecfdf5;color:#065f46}
 .pyq-ans p.pyq-why{background:#f8fafc;border:1px solid #e2e8f0;color:#334155;line-height:1.6}
 .pyq-flag{display:block;font-size:12px;font-weight:500;color:#64748b;margin-top:2px}
+/* Mentor brief (5-part Prelims + Mains summary) */
+.study-card.mentor-brief{position:relative;overflow:hidden;border-left-width:1px;background:#fffdf7}
+.study-card.mentor-brief::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#d97706}
+.mentor-brief h3{margin-top:1.4em;font-size:1.05rem;color:#92400e}
+.mentor-brief h4{margin:1em 0 .4em;font-size:.95rem}
+.mentor-brief .brief-def,.mentor-brief .brief-concl{background:#fef3c7;border-radius:8px;padding:.7em .9em;font-style:italic}
+.mentor-brief .ca-flag{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;background:#dc2626;color:#fff;border-radius:999px;padding:.1em .6em;margin-right:.3em;vertical-align:middle}
+.mentor-brief ul.brief-ca{list-style:none;padding-left:0}
+.mentor-brief ul.brief-ca li{margin:.5em 0}
