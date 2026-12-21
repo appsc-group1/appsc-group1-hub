@@ -31,6 +31,7 @@ NAV_LINKS = [
     ("index.html#subjects", "Subjects"),
     ("pyqs/index.html", "PYQs"),
     ("practice/index.html", "Practice"),
+    ("tests/index.html", "Top 100 Tests"),
     ("current-affairs/index.html", "Current Affairs"),
     ("search.html", "Search"),
 ]
@@ -205,7 +206,7 @@ def build_practice():
     pending = [n for k, n in SUBJECTS.items() if not os.path.exists(os.path.join(ROOT, "practice", k + ".html"))]
     body = ('<div class="breadcrumbs"><a href="../index.html">Home</a> / Practice</div><h1>Practice quizzes</h1>'
             '<div class="syllabus-line">Instant-feedback MCQs built from the topic notes, labelled as practice. For real exam questions, use the '
-            '<a href="../pyqs/index.html">official papers</a>.</div><div class="cards">' + "".join(cards) + "</div>"
+            '<a href="../pyqs/index.html">official papers</a>. For full-length timed tests with negative marking, try the <a href="../tests/index.html">Top 100 MCQ tests</a>.</div><div class="cards">' + "".join(cards) + "</div>"
             + (f'<p class="muted">Coming as their notes are completed: {", ".join(html.escape(p) for p in pending)}.</p>' if pending else ""))
     open(os.path.join(ROOT, "practice", "index.html"), "w", encoding="utf-8").write(
         '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
