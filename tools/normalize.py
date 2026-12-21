@@ -205,7 +205,7 @@ def build_search_index():
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if not d.startswith(".") and d != "tools"]
         for f in sorted(fn):
-            if not f.endswith(".html") or f == "search.html":
+            if not f.endswith(".html") or f == "search.html" or f.startswith("google"):
                 continue
             path = os.path.join(dp, f)
             relpath = os.path.relpath(path, ROOT).replace(os.sep, "/")
@@ -276,7 +276,7 @@ def main():
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if not d.startswith(".") and d != "tools"]
         for f in fn:
-            if f.endswith(".html"):
+            if f.endswith(".html") and not f.startswith("google"):
                 changed += process(os.path.join(dp, f))
     print(f"updated {changed} pages; search index has {build_search_index()} pages; sitemap has {build_sitemap()} pages")
 
