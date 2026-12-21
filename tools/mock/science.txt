@@ -1,0 +1,1110 @@
+## Space
+? India's first satellite, Aryabhata, was launched in 1975 using a rocket of:
+a) India
+b) The Soviet Union
+c) The USA
+d) France
+= b
+> Aryabhata was launched on 19 April 1975 from Kapustin Yar on a Soviet Kosmos-3M rocket. India's first own launch to orbit was Rohini on SLV-3 in 1980.
+a: India did not have an orbital rocket in 1975.
+c: The USA did not launch Aryabhata.
+d: France did not launch Aryabhata.
+
+? Chandrayaan-3's Vikram lander touched down near the Moon's south pole on:
+a) 14 July 2023
+b) 23 August 2023
+c) 2 September 2023
+d) 22 July 2019
+= b
+> Vikram landed on 23 August 2023, making India the first country to land near the lunar south pole. 23 August is now National Space Day. The landing point is called Shiv Shakti point.
+a: 14 July 2023 was the launch date.
+c: 2 September 2023 was Aditya-L1's launch date.
+d: 22 July 2019 was Chandrayaan-2's launch date.
+
+? Aditya-L1 studies the Sun from which point?
+a) Low Earth orbit
+b) Lagrange point L1
+c) Lagrange point L2
+d) The Moon's orbit
+= b
+> Aditya-L1 orbits the Sun-Earth Lagrange point L1, about 1.5 million km from Earth, giving an uninterrupted view of the Sun. It reached a halo orbit in January 2024.
+a: Low Earth orbit would have eclipses and is too close.
+c: L2 is behind the Earth, used by telescopes like JWST.
+d: The Moon's orbit is not used.
+
+? ISRO's SpaDeX mission in January 2025 demonstrated:
+a) Space docking
+b) A crewed flight
+c) A Mars landing
+d) A reusable rocket landing
+= a
+> SpaDeX (Space Docking Experiment) docked two small satellites in orbit in January 2025, making India the fourth country to dock in space. Docking is needed for the Bharatiya Antariksh Station.
+b: The crewed flight is Gaganyaan.
+c: India has not landed on Mars.
+d: Reusable launch tests are under RLV.
+
+? NISAR, launched in July 2025, is a joint satellite of ISRO and:
+a) ESA
+b) NASA
+c) JAXA
+d) CNES
+= b
+> NISAR (NASA-ISRO Synthetic Aperture Radar) is the first satellite with dual-band (L and S) radar. It was launched on GSLV-F16 from Sriharikota on 30 July 2025.
+a: ESA is Europe's agency.
+c: JAXA is Japan's agency, partner in the planned LUPEX mission.
+d: CNES is France's agency.
+
+? India's regional navigation satellite system is called:
+a) GAGAN
+b) NavIC
+c) GLONASS
+d) Galileo
+= b
+> NavIC (IRNSS) covers India and about 1,500 km around it. GAGAN is a satellite-based augmentation system for aviation that improves GPS accuracy.
+a: GAGAN improves GPS but is not a full navigation constellation.
+c: GLONASS is Russia's system.
+d: Galileo is Europe's system.
+
+? Satish Dhawan Space Centre, ISRO's launch port, is in:
+a) Thumba, Kerala
+b) Sriharikota, Andhra Pradesh
+c) Chandipur, Odisha
+d) Kulasekarapattinam, Tamil Nadu
+= b
+> SDSC SHAR is on Sriharikota island in Tirupati district, AP. A third launch pad was approved in January 2025. A second spaceport for small rockets is coming up at Kulasekarapattinam.
+a: Thumba is a sounding rocket station.
+c: Chandipur is a DRDO missile test range.
+d: Kulasekarapattinam is the new SSLV spaceport under construction.
+
+? Who was the first Indian to go to the International Space Station?
+a) Rakesh Sharma
+b) Shubhanshu Shukla
+c) Kalpana Chawla
+d) Sunita Williams
+= b
+> Group Captain Shubhanshu Shukla flew on the Axiom-4 mission in June-July 2025, becoming the first Indian on the ISS. Rakesh Sharma flew to the Soviet Salyut-7 station in 1984.
+a: Rakesh Sharma went to Salyut-7, not the ISS.
+c: Kalpana Chawla flew on the Space Shuttle and died in the Columbia disaster (2003).
+d: Sunita Williams is a NASA astronaut of Indian origin, not an Indian citizen.
+
+? Geostationary satellites orbit at an altitude of about:
+a) 500 km
+b) 2,000 km
+c) 20,000 km
+d) 35,786 km
+= d
+> At about 35,786 km above the equator, a satellite's period equals one day, so it appears fixed. INSAT and GSAT satellites use this orbit.
+a: 500 km is low Earth orbit.
+b: 2,000 km is the upper limit of LEO.
+c: 20,000 km is roughly the GPS (MEO) altitude.
+
+? The Indian body that authorises and promotes private space activities is:
+a) IN-SPACe
+b) NSIL
+c) Antrix
+d) DRDO
+= a
+> IN-SPACe (Indian National Space Promotion and Authorisation Centre), set up in 2020, authorises private space activities. NSIL is ISRO's commercial arm.
+b: NSIL is a public sector company that sells ISRO services.
+c: Antrix was ISRO's older commercial arm.
+d: DRDO is the defence research body.
+
+## Defence technology
+? The Integrated Guided Missile Development Programme was led by:
+a) Homi Bhabha
+b) A.P.J. Abdul Kalam
+c) Vikram Sarabhai
+d) Satish Dhawan
+= b
+> Kalam led the IGMDP from 1983, which developed Prithvi, Agni, Trishul, Akash and Nag missiles.
+a: Bhabha led the nuclear programme.
+c: Sarabhai founded ISRO.
+d: Satish Dhawan led ISRO after Sarabhai.
+
+? BrahMos is a joint venture between India and:
+a) Russia
+b) Israel
+c) France
+d) USA
+= a
+> BrahMos, named after the Brahmaputra and Moskva rivers, is a supersonic cruise missile from an India-Russia JV. It was used in Operation Sindoor (May 2025).
+b: Israel partners with India on Barak-8 (MRSAM).
+c: France supplied the Rafale jets.
+d: The USA supplies aircraft like the C-17.
+
+? Mission Divyastra (March 2024) tested which capability in Agni-V?
+a) MIRV (Multiple Independently Targetable Re-entry Vehicles)
+b) Hypersonic glide
+c) Submarine launch
+d) Anti-satellite
+= a
+> Mission Divyastra was the first flight test of Agni-V with MIRV technology, which allows one missile to hit several targets.
+b: Hypersonic tests were separate (November 2024).
+c: Submarine launch is the K-series.
+d: The anti-satellite test was Mission Shakti (2019).
+
+? India's anti-satellite missile test, Mission Shakti, was conducted in:
+a) 2017
+b) 2019
+c) 2021
+d) 2023
+= b
+> On 27 March 2019 India destroyed one of its own satellites in low Earth orbit, becoming the fourth country with ASAT capability.
+a: 2017 is not the year.
+c: 2021 is not the year.
+d: 2023 is not the year.
+
+? India's first indigenous aircraft carrier is:
+a) INS Viraat
+b) INS Vikramaditya
+c) INS Vikrant (2022)
+d) INS Arihant
+= c
+> INS Vikrant, built by Cochin Shipyard, was commissioned on 2 September 2022.
+a: INS Viraat was ex-British.
+b: INS Vikramaditya was ex-Russian.
+d: INS Arihant is a nuclear submarine.
+
+? Which DRDO lab in Visakhapatnam develops underwater weapons?
+a) NSTL
+b) DRDL
+c) ADE
+d) DMRL
+= a
+> The Naval Science and Technological Laboratory (NSTL) in Visakhapatnam develops torpedoes and underwater systems.
+b: DRDL (Hyderabad) develops missiles.
+c: ADE (Bengaluru) develops aeronautical systems.
+d: DMRL (Hyderabad) develops materials.
+
+## Nuclear and energy
+? The three-stage nuclear programme of India was designed by:
+a) Homi J. Bhabha
+b) Vikram Sarabhai
+c) Raja Ramanna
+d) M.R. Srinivasan
+= a
+> Homi Bhabha planned three stages to use India's large thorium reserves: PHWRs, fast breeders and thorium reactors.
+b: Sarabhai led the space programme.
+c: Ramanna led the 1974 test.
+d: Srinivasan was a later AEC chairman.
+
+? The Prototype Fast Breeder Reactor is at:
+a) Tarapur
+b) Kalpakkam
+c) Kudankulam
+d) Rawatbhata
+= b
+> The 500 MWe PFBR at Kalpakkam (Tamil Nadu) began core loading in March 2024. It is the key to stage two of the programme.
+a: Tarapur has India's first reactors (1969).
+c: Kudankulam has Russian-built VVERs.
+d: Rawatbhata has PHWRs in Rajasthan.
+
+? India's target for nuclear power capacity by 2047 is:
+a) 22.5 GW
+b) 50 GW
+c) 100 GW
+d) 500 GW
+= c
+> The Nuclear Energy Mission (Budget 2025-26) set a target of 100 GW by 2047 and Rs 20,000 crore for small modular reactors.
+a: 22.5 GW was an older target.
+b: 50 GW is not the target.
+d: 500 GW is the 2030 non-fossil capacity target.
+
+? The National Green Hydrogen Mission aims to produce how much green hydrogen a year by 2030?
+a) 1 MMT
+b) 5 MMT
+c) 10 MMT
+d) 50 MMT
+= b
+> The mission (January 2023) targets 5 million tonnes a year by 2030 with an outlay of Rs 19,744 crore. A large green hydrogen and ammonia complex is coming up at Kakinada.
+a: 1 MMT is too low.
+c: 10 MMT is not the target.
+d: 50 MMT is far above the target.
+
+? India's non-fossil installed power capacity crossed 50% of the total in:
+a) June 2025
+b) March 2021
+c) January 2030
+d) Not yet
+= a
+> India reached 50% non-fossil installed capacity in June 2025, five years ahead of its NDC goal. The updated NDC (2026) targets 60% by 2035.
+b: March 2021 is too early.
+c: 2030 was the original target year.
+d: It has already been reached.
+
+? Which gas makes up most of natural gas?
+a) Ethane
+b) Methane
+c) Propane
+d) Butane
+= b
+> Natural gas is mostly methane (CH4). LPG is mainly propane and butane.
+a: Ethane is a smaller part.
+c: Propane is mainly in LPG.
+d: Butane is mainly in LPG.
+
+? PM Surya Ghar Muft Bijli Yojana gives households:
+a) Rooftop solar with up to 300 units free a month
+b) Free LPG cylinders
+c) Free electric vehicles
+d) Free batteries
+= a
+> PM Surya Ghar (February 2024) aims to install rooftop solar on one crore homes with subsidies, giving up to 300 units a month free.
+b: Free LPG is under Ujjwala.
+c: EVs are under PM E-DRIVE.
+d: Batteries are not the scheme.
+
+## Biotechnology and health
+? CRISPR-Cas9 is a tool used for:
+a) Genome editing
+b) Measuring earthquakes
+c) Weather forecasting
+d) Space docking
+= a
+> CRISPR-Cas9 cuts DNA at chosen places to edit genes. Jennifer Doudna and Emmanuelle Charpentier won the Chemistry Nobel in 2020 for it.
+b: Earthquakes are measured with seismographs.
+c: Weather forecasting uses models and satellites.
+d: Space docking is an engineering task.
+
+? India's first genome-edited rice varieties, released in May 2025, include:
+a) DRR Dhan 100 (Kamala)
+b) Pusa Basmati 1121
+c) Swarna
+d) IR-8
+= a
+> ICAR released DRR Dhan 100 (Kamala) and Pusa DST Rice 1, the world's first genome-edited rice varieties, in May 2025. They promise higher yield and tolerance to stress.
+b: Pusa Basmati 1121 is a conventionally bred variety.
+c: Swarna (MTU 7029) is a conventional variety from AP.
+d: IR-8 was the Green Revolution "miracle rice".
+
+? Bt cotton contains a gene from:
+a) Bacillus thuringiensis
+b) E. coli
+c) Rhizobium
+d) Agrobacterium
+= a
+> Bt cotton carries the cry gene from the bacterium Bacillus thuringiensis, making a protein toxic to bollworms. It was approved in India in 2002.
+b: E. coli is used in labs but is not the Bt source.
+c: Rhizobium fixes nitrogen.
+d: Agrobacterium is used to transfer genes, not the Bt source.
+
+? Which body approves the release of GM crops in India?
+a) GEAC
+b) ICAR
+c) FSSAI
+d) NBA
+= a
+> The Genetic Engineering Appraisal Committee under MoEFCC approves environmental release of GM organisms, under the 1989 Rules of the EP Act.
+b: ICAR does agricultural research.
+c: FSSAI regulates food safety.
+d: The NBA regulates access to biological resources.
+
+? The vaccine against cervical cancer given to girls from February 2026 targets:
+a) HPV (Human Papillomavirus)
+b) Hepatitis B
+c) HIV
+d) Measles
+= a
+> India began nationwide single-dose HPV vaccination for 14-year-old girls in February 2026 to prevent cervical cancer.
+b: Hepatitis B vaccine is given at birth.
+c: There is no licensed HIV vaccine.
+d: Measles is covered by MR vaccine.
+
+? Which disease is caused by a protozoan?
+a) Tuberculosis
+b) Malaria
+c) Dengue
+d) Typhoid
+= b
+> Malaria is caused by Plasmodium, a protozoan, spread by female Anopheles mosquitoes. India targets malaria elimination by 2030.
+a: TB is bacterial.
+c: Dengue is viral.
+d: Typhoid is bacterial.
+
+? India was declared free of trachoma by WHO in:
+a) 2014
+b) 2019
+c) 2024
+d) 2026
+= c
+> WHO certified India free of trachoma as a public health problem in October 2024. India was declared polio-free in 2014.
+a: 2014 was the polio-free certification.
+b: 2019 is not correct.
+d: 2026 is not correct.
+
+? Chronic kidney disease of unknown cause is a major problem in which AP region?
+a) Uddanam (Srikakulam)
+b) Araku
+c) Kadapa
+d) Nellore
+= a
+> Uddanam, a coastal area of Srikakulam district, has a high rate of CKD of unknown cause. The state has set up a kidney research centre and dialysis units there.
+b: Araku is known for coffee and malaria, not CKDu.
+c: Kadapa is not known for CKDu.
+d: Nellore is not known for CKDu.
+
+? Fluorosis is caused by too much:
+a) Fluoride in drinking water
+b) Iron in soil
+c) Arsenic in rice
+d) Iodine in salt
+= a
+> Excess fluoride causes dental and skeletal fluorosis. Parts of Prakasam and Nalgonda (Telangana) have been affected.
+b: Iron excess does not cause fluorosis.
+c: Arsenic causes arsenicosis.
+d: Iodine prevents goitre.
+
+? Which vitamin deficiency causes scurvy?
+a) Vitamin A
+b) Vitamin B1
+c) Vitamin C
+d) Vitamin D
+= c
+> Lack of vitamin C (ascorbic acid) causes scurvy, with bleeding gums and poor wound healing.
+a: Vitamin A deficiency causes night blindness.
+b: Vitamin B1 deficiency causes beriberi.
+d: Vitamin D deficiency causes rickets.
+
+? Which blood group is called the universal donor?
+a) A
+b) B
+c) AB
+d) O negative
+= d
+> O negative red cells have no A, B or Rh antigens, so they can be given to anyone in emergencies. AB positive is the universal recipient.
+a: A cannot be given to B or O recipients.
+b: B cannot be given to A or O recipients.
+c: AB is the universal recipient, not donor.
+
+? Insulin is produced by:
+a) Alpha cells of the pancreas
+b) Beta cells of the islets of Langerhans
+c) The liver
+d) The thyroid
+= b
+> Beta cells in the pancreatic islets make insulin, which lowers blood sugar. Alpha cells make glucagon.
+a: Alpha cells make glucagon.
+c: The liver stores glycogen but does not make insulin.
+d: The thyroid makes thyroxine.
+
+## ICT and emerging technology
+? India hosted the AI Impact Summit in:
+a) February 2026, New Delhi
+b) November 2023, Bletchley Park
+c) February 2025, Paris
+d) May 2024, Seoul
+= a
+> India hosted the AI Impact Summit in New Delhi from 16 to 20 February 2026, following Bletchley (2023), Seoul (2024) and Paris (2025).
+b: Bletchley Park hosted the first AI Safety Summit.
+c: Paris hosted the AI Action Summit.
+d: Seoul hosted the second summit.
+
+? The IndiaAI Mission was approved in March 2024 with an outlay of about:
+a) Rs 1,000 crore
+b) Rs 10,372 crore
+c) Rs 76,000 crore
+d) Rs 1 lakh crore
+= b
+> The IndiaAI Mission has about Rs 10,372 crore for compute capacity (GPUs), datasets, foundation models and skills.
+a: Rs 1,000 crore is too low.
+c: Rs 76,000 crore is the semiconductor mission's outlay.
+d: Rs 1 lakh crore is the RDI scheme corpus.
+
+? Section 66A of the IT Act was struck down in:
+a) Shreya Singhal case (2015)
+b) Puttaswamy case (2017)
+c) Anuradha Bhasin case (2020)
+d) Kesavananda Bharati case
+= a
+> In Shreya Singhal v Union of India (2015), the Supreme Court struck down Section 66A, which punished "offensive" online messages, for violating free speech.
+b: Puttaswamy dealt with privacy.
+c: Anuradha Bhasin dealt with internet shutdowns.
+d: Kesavananda dealt with basic structure.
+
+? CERT-In is the national agency for:
+a) Cyber security incident response
+b) Space research
+c) Nuclear safety
+d) Food standards
+= a
+> The Indian Computer Emergency Response Team (under MeitY) handles cyber security incidents; firms must report incidents to it within six hours.
+b: Space research is ISRO.
+c: Nuclear safety is AERB.
+d: Food standards are FSSAI.
+
+? Cybercrime cases in India in 2024 (NCRB, released May 2026) rose by about:
+a) 5%
+b) 17%
+c) 40%
+d) They fell
+= b
+> NCRB's Crime in India 2024 report recorded 1,01,928 cybercrime cases, a rise of about 17%, even as total cognisable crimes fell 6%.
+a: 5% is too low.
+c: 40% is too high.
+d: They rose.
+
+? Quantum computers use "qubits", which can:
+a) Be in a superposition of 0 and 1
+b) Only be 0
+c) Only be 1
+d) Store analog sound
+= a
+> A qubit can exist in a superposition of 0 and 1 and can be entangled with other qubits, allowing some problems to be solved much faster.
+b: Classical bits are 0 or 1, not qubits only 0.
+c: Qubits are not restricted to 1.
+d: Qubits are not analog sound storage.
+
+? India's first Quantum Reference Facility was dedicated in April 2026 at:
+a) Amaravati
+b) Bengaluru
+c) Pune
+d) Hyderabad
+= a
+> The Quantum Reference Facility was dedicated in the Amaravati Quantum Valley on 14 April 2026. The National Quantum Mission (2023) has Rs 6,003 crore.
+b: Bengaluru has quantum hubs but not this facility.
+c: Pune has other centres.
+d: Hyderabad is not the site.
+
+? Blockchain technology is best described as:
+a) A distributed, tamper-resistant digital ledger
+b) A type of computer virus
+c) A space launch vehicle
+d) A medical scan
+= a
+> Blockchain records transactions in linked blocks spread across many computers, making changes hard. It is used in crypto-assets, land records and supply chains.
+b: It is not a virus.
+c: It is not a rocket.
+d: It is not a medical scan.
+
+? 5G services were launched in India in:
+a) October 2022
+b) January 2020
+c) August 2024
+d) March 2019
+= a
+> 5G services were launched on 1 October 2022 at the India Mobile Congress. India also aims to lead in 6G through the Bharat 6G Alliance.
+b: January 2020 is too early.
+c: August 2024 is too late.
+d: March 2019 is too early.
+
+? UPI was launched by NPCI in:
+a) 2016
+b) 2010
+c) 2019
+d) 2008
+= a
+> UPI was launched in April 2016 by NPCI. It is now used in several countries, including Singapore, UAE and France.
+b: 2010 is not correct.
+c: 2019 is not correct.
+d: 2008 is when NPCI was set up.
+
+## Environment
+? The Montreal Protocol (1987) aims to protect:
+a) The ozone layer
+b) Wetlands
+c) Migratory species
+d) Forests
+= a
+> The Montreal Protocol phases out ozone-depleting substances like CFCs. Its 2016 Kigali Amendment phases down HFCs, which are greenhouse gases.
+b: Wetlands are under Ramsar.
+c: Migratory species are under CMS.
+d: Forests have no global treaty of this kind.
+
+? India's updated NDC (April 2026) aims to cut emission intensity of GDP from 2005 levels by 2035 by:
+a) 33-35%
+b) 45%
+c) 47%
+d) 60%
+= c
+> The 2026 NDC targets a 47% cut in emission intensity from 2005 levels by 2035 and 60% non-fossil power capacity. India's net zero target is 2070.
+a: 33-35% by 2030 was India's first NDC (2015).
+b: 45% by 2030 was the 2022 NDC.
+d: 60% is the non-fossil capacity target, not the intensity cut.
+
+? The National Clean Air Programme (NCAP) was launched in:
+a) 2014
+b) 2019
+c) 2021
+d) 2024
+= b
+> NCAP (2019) covers 131 cities, mostly non-attainment cities, with a target of up to 40% cut in PM10 by 2025-26. Visakhapatnam is one AP city in it.
+a: 2014 saw Swachh Bharat.
+c: 2021 saw Mission LiFE.
+d: 2024 is too late.
+
+? Which gas has the highest share in India's greenhouse gas emissions?
+a) Carbon dioxide
+b) Methane
+c) Nitrous oxide
+d) Ozone
+= a
+> Carbon dioxide, mostly from coal and oil, makes up the largest share. Methane, mainly from rice fields and livestock, is second.
+b: Methane is second.
+c: Nitrous oxide is smaller.
+d: Ozone is not counted this way.
+
+? Single-use plastic items were banned in India from:
+a) 1 July 2022
+b) 2 October 2019
+c) 1 January 2021
+d) 5 June 2023
+= a
+> Under the Plastic Waste Management Amendment Rules, 2021, identified single-use plastic items were banned from 1 July 2022.
+b: 2 October 2019 saw a campaign, not the legal ban.
+c: 1 January 2021 is not correct.
+d: 5 June 2023 was World Environment Day.
+
+? Which Act is the umbrella law for environmental protection in India?
+a) Environment (Protection) Act, 1986
+b) Wildlife (Protection) Act, 1972
+c) Water Act, 1974
+d) Forest Act, 1927
+= a
+> The EP Act, 1986, passed after the Bhopal gas tragedy, is an umbrella law that lets the Centre set standards and issue notifications like EIA 2006.
+b: The WPA protects wildlife.
+c: The Water Act deals with water pollution.
+d: The Forest Act deals with forest management.
+
+? The International Solar Alliance has its headquarters at:
+a) Gurugram, India
+b) Paris
+c) Abu Dhabi
+d) Geneva
+= a
+> The ISA, launched by India and France at COP21 (2015), is headquartered in Gurugram. It is the first treaty-based international body based in India.
+b: Paris was where it was launched.
+c: Abu Dhabi hosts IRENA.
+d: Geneva hosts many UN bodies.
+
+? Which is the main cause of coral bleaching?
+a) Rise in sea temperature
+b) Low tides
+c) Heavy rain
+d) Earthquakes
+= a
+> Corals expel their symbiotic algae (zooxanthellae) when water gets too warm, turning white. Repeated bleaching can kill reefs.
+b: Low tides can expose corals but are not the main cause.
+c: Heavy rain lowers salinity locally but is not the main cause.
+d: Earthquakes are not a main cause.
+
+? "Eutrophication" of lakes is caused mainly by:
+a) Excess nutrients like nitrates and phosphates
+b) Low temperature
+c) Fish overgrowth
+d) Salt
+= a
+> Fertiliser run-off and sewage add nitrates and phosphates, causing algal blooms that use up oxygen and kill fish. Kolleru has faced this from aquaculture.
+b: Low temperature does not cause it.
+c: Fish do not cause it.
+d: Salt does not cause it.
+
+? The "Green Credit Programme" was notified in:
+a) 2023
+b) 2015
+c) 2019
+d) 2025
+= a
+> The Green Credit Programme (October 2023) rewards voluntary green actions like tree planting with tradable credits. It came under the Mission LiFE idea.
+b: 2015 is not correct.
+c: 2019 is not correct.
+d: 2025 is not correct.
+
+## Disaster management
+? The National Disaster Management Authority is chaired by:
+a) The Home Minister
+b) The Prime Minister
+c) The President
+d) The Cabinet Secretary
+= b
+> Under the DM Act, 2005, the PM chairs the NDMA. Chief Ministers chair the State DMAs and district collectors the District DMAs.
+a: The Home Minister handles the Ministry, but the PM chairs the NDMA.
+c: The President has no role.
+d: The Cabinet Secretary chairs the National Crisis Management Committee.
+
+? The Disaster Management (Amendment) Act, 2025 provides for:
+a) Urban Disaster Management Authorities for large cities
+b) Abolishing NDRF
+c) Making disaster a Union List subject
+d) Ending state disaster funds
+= a
+> The 2025 amendment allows Urban DMAs for state capitals and big cities, and national and state disaster databases.
+b: The NDRF continues.
+c: Disaster management is not in any list; it was not moved.
+d: State funds continue.
+
+## Physics and chemistry in daily life
+? The SI unit of force is:
+a) Joule
+b) Newton
+c) Pascal
+d) Watt
+= b
+> The newton is the SI unit of force (1 N = 1 kg m/s squared).
+a: The joule is the unit of energy.
+c: The pascal is the unit of pressure.
+d: The watt is the unit of power.
+
+? Which law explains why a rocket moves forward?
+a) Newton's third law
+b) Boyle's law
+c) Ohm's law
+d) Hooke's law
+= a
+> A rocket pushes gas backward, and the gas pushes the rocket forward (action and reaction).
+b: Boyle's law relates gas pressure and volume.
+c: Ohm's law relates voltage, current and resistance.
+d: Hooke's law relates force and stretch in springs.
+
+? The blue colour of the sky is due to:
+a) Reflection
+b) Rayleigh scattering
+c) Refraction
+d) Total internal reflection
+= b
+> Air molecules scatter shorter (blue) wavelengths far more than red, so the sky looks blue. At sunrise and sunset, light travels further, so red dominates.
+a: Reflection is not the cause.
+c: Refraction causes rainbows and mirages.
+d: Total internal reflection is used in optical fibres.
+
+? Optical fibres work on the principle of:
+a) Total internal reflection
+b) Diffraction
+c) Polarisation
+d) Interference
+= a
+> Light stays inside the fibre by repeatedly reflecting off the core-cladding boundary because it hits at angles above the critical angle.
+b: Diffraction is bending around obstacles.
+c: Polarisation is about wave direction.
+d: Interference is about overlapping waves.
+
+? Which metal is liquid at room temperature?
+a) Mercury
+b) Sodium
+c) Gallium
+d) Lead
+= a
+> Mercury is liquid at room temperature. Gallium melts just above (about 30°C), so it can melt in the hand but is solid at typical room temperature.
+b: Sodium is a soft solid.
+c: Gallium is solid at normal room temperature (melts at about 30°C).
+d: Lead is solid.
+
+? Baking soda is chemically:
+a) Sodium bicarbonate
+b) Sodium carbonate
+c) Calcium carbonate
+d) Sodium chloride
+= a
+> Baking soda is sodium bicarbonate (NaHCO3). Washing soda is sodium carbonate.
+b: Sodium carbonate is washing soda.
+c: Calcium carbonate is limestone or chalk.
+d: Sodium chloride is common salt.
+
+? Plaster of Paris is made by heating:
+a) Gypsum
+b) Limestone
+c) Bauxite
+d) Sand
+= a
+> Heating gypsum (calcium sulphate dihydrate) to about 120°C gives Plaster of Paris (calcium sulphate hemihydrate). It sets hard when mixed with water.
+b: Heating limestone gives quicklime.
+c: Bauxite is aluminium ore.
+d: Sand is used for glass.
+
+? The pH of pure water at 25°C is:
+a) 0
+b) 5
+c) 7
+d) 14
+= c
+> Pure water is neutral, with pH 7 at 25°C. Below 7 is acidic, above 7 is basic.
+a: pH 0 is strongly acidic.
+b: pH 5 is acidic.
+d: pH 14 is strongly basic.
+
+? Which gas is used in fluorescent tubes and neon signs giving red-orange light?
+a) Neon
+b) Oxygen
+c) Nitrogen
+d) Hydrogen
+= a
+> Neon glows reddish-orange when electricity passes through it. Other noble gases give other colours.
+b: Oxygen is not used for this.
+c: Nitrogen is not used for this.
+d: Hydrogen is not used for this.
+
+? Which element is the main component of LED chips in white light LEDs?
+a) Gallium (in gallium nitride)
+b) Tungsten
+c) Mercury
+d) Sodium
+= a
+> White LEDs usually use a blue gallium nitride chip with a phosphor coating. The 2014 Physics Nobel was for blue LEDs. UJALA distributed over 36 crore LED bulbs.
+b: Tungsten is used in filament bulbs.
+c: Mercury is used in CFLs.
+d: Sodium is used in street lamps.
+
+? Sound cannot travel through:
+a) Water
+b) Steel
+c) Vacuum
+d) Air
+= c
+> Sound needs a medium (solid, liquid or gas) to travel. It is fastest in solids.
+a: Sound travels through water (about 1,500 m/s).
+b: Sound travels fastest in steel.
+d: Sound travels through air (about 343 m/s).
+
+## Biology basics
+? Which organelle is called the "powerhouse of the cell"?
+a) Nucleus
+b) Mitochondria
+c) Ribosome
+d) Golgi body
+= b
+> Mitochondria produce ATP through cellular respiration. They have their own DNA.
+a: The nucleus controls the cell.
+c: Ribosomes make proteins.
+d: The Golgi body packs and ships proteins.
+
+? Photosynthesis takes place in:
+a) Chloroplasts
+b) Mitochondria
+c) Vacuoles
+d) Lysosomes
+= a
+> Chloroplasts contain chlorophyll, which captures light to make glucose from carbon dioxide and water, releasing oxygen.
+b: Mitochondria carry out respiration.
+c: Vacuoles store substances.
+d: Lysosomes break down waste.
+
+? Which is the largest gland in the human body?
+a) Liver
+b) Pancreas
+c) Thyroid
+d) Pituitary
+= a
+> The liver is the largest internal gland; it makes bile, stores glycogen and detoxifies the blood.
+b: The pancreas is smaller.
+c: The thyroid is smaller.
+d: The pituitary is pea-sized, called the master gland.
+
+? Which is NOT a communicable disease?
+a) Diabetes
+b) Tuberculosis
+c) COVID-19
+d) Cholera
+= a
+> Diabetes is a non-communicable disease; NCDs cause about 65% of deaths in India. The others spread from person to person or through water.
+b: TB is spread by air.
+c: COVID-19 is spread by air.
+d: Cholera is spread by contaminated water.
+
+? Rabies is caused by a:
+a) Virus
+b) Bacterium
+c) Fungus
+d) Protozoan
+= a
+> Rabies is a viral disease spread by bites of infected animals, mainly dogs. It is almost always fatal once symptoms start but preventable by vaccine.
+b: It is not bacterial.
+c: It is not fungal.
+d: It is not protozoan.
+
+? The "One Health" approach links:
+a) Human, animal and environmental health
+b) Only hospital care
+c) Only mental health
+d) Only sports
+= a
+> One Health recognises that many diseases (like zoonoses) cross between animals, people and the environment. India's National One Health Mission promotes this.
+b: It is broader than hospitals.
+c: It is not only mental health.
+d: It has nothing to do with sports.
+
+## Institutions and policy
+? National Science Day is celebrated on 28 February to mark:
+a) The discovery of the Raman Effect
+b) India's first satellite
+c) Pokhran-I
+d) Kalam's birthday
+= a
+> C.V. Raman announced the Raman Effect on 28 February 1928; he won the Physics Nobel in 1930.
+b: Aryabhata was launched in April 1975.
+c: Pokhran-I was in May 1974.
+d: Kalam's birthday (15 October) is World Students' Day.
+
+? The Anusandhan National Research Foundation (ANRF) was set up by an Act of:
+a) 2023
+b) 2016
+c) 2010
+d) 2025
+= a
+> The ANRF Act, 2023 set up the foundation to fund research, with about Rs 50,000 crore over five years, much from industry.
+b: 2016 saw Atal Innovation Mission.
+c: 2010 is not correct.
+d: 2025 saw the RDI scheme.
+
+? India's Research, Development and Innovation (RDI) scheme approved in July 2025 has a corpus of:
+a) Rs 10,000 crore
+b) Rs 50,000 crore
+c) Rs 1 lakh crore
+d) Rs 5 lakh crore
+= c
+> The RDI scheme has a Rs 1 lakh crore corpus to give long-term, low-interest finance for private research and innovation in strategic sectors.
+a: Rs 10,000 crore is too low.
+b: Rs 50,000 crore is the ANRF figure.
+d: Rs 5 lakh crore is too high.
+
+? Yellapragada SubbaRow, born in Bhimavaram, is known for:
+a) Discovering folic acid synthesis and developing methotrexate
+b) The Raman effect
+c) Space research
+d) Nuclear weapons
+= a
+> SubbaRow helped synthesise folic acid, developed methotrexate (a cancer drug) and identified the role of ATP and phosphocreatine in muscles.
+b: The Raman effect is C.V. Raman's discovery.
+c: Space research is linked to Sarabhai and others.
+d: Nuclear work is linked to Bhabha and Ramanna.
+
+? The National Atmospheric Research Laboratory (NARL) is at:
+a) Gadanki, Andhra Pradesh
+b) Thumba, Kerala
+c) Ahmedabad, Gujarat
+d) Pune, Maharashtra
+= a
+> NARL, under the Department of Space, is at Gadanki in Tirupati district and has the MST radar for atmospheric studies.
+b: Thumba has VSSC.
+c: Ahmedabad has PRL and SAC.
+d: Pune has IITM.
+
+? The Geographical Indication tag for Araku Valley coffee was given in:
+a) 2019
+b) 2004
+c) 2012
+d) 2023
+= a
+> Araku Valley Arabica coffee got the GI tag in 2019. Darjeeling tea was India's first GI (2004).
+b: 2004 was Darjeeling tea.
+c: 2012 is not correct.
+d: 2023 is not correct.
+
+? The Patents Act section that prevents "evergreening" of patents is:
+a) Section 3(d)
+b) Section 66A
+c) Section 377
+d) Section 124A
+= a
+> Section 3(d) of the Patents Act, 1970 says new forms of known substances are not patentable unless they show better efficacy. The Supreme Court upheld it in Novartis (2013).
+b: Section 66A was in the IT Act.
+c: Section 377 was in the IPC.
+d: Section 124A (sedition) was in the IPC.
+
+? Which is India's apex body for agricultural research?
+a) ICAR
+b) ICMR
+c) CSIR
+d) DBT
+= a
+> The Indian Council of Agricultural Research (1929) runs over 100 institutes and coordinates farm research.
+b: ICMR handles medical research.
+c: CSIR handles industrial research.
+d: DBT handles biotechnology.
+
+? The "Ayushman Arogya Mandirs" are the new name of:
+a) Health and Wellness Centres under Ayushman Bharat
+b) District hospitals
+c) Medical colleges
+d) Private clinics
+= a
+> Ayushman Bharat's Health and Wellness Centres, which give comprehensive primary care, were renamed Ayushman Arogya Mandirs in 2023.
+b: District hospitals are separate.
+c: Medical colleges are separate.
+d: They are public, not private.
+
+? AP's Sanjeevani programme, launched in June 2026, is about:
+a) Digital health records for all citizens
+b) Free ambulances only
+c) Crop insurance
+d) School meals
+= a
+> Sanjeevani creates digital health records for citizens, rolled out statewide from 15 August 2026.
+b: Ambulances are under 108 services.
+c: Crop insurance is under PMFBY and state schemes.
+d: School meals are under PM POSHAN.
+
+? Bt crops resist insect pests mainly through:
+a) Insect resistance through Cry proteins
+b) Herbicide tolerance only
+c) Drought tolerance only
+d) Vitamin A enrichment
+= a
+> Bt crops make Cry proteins that kill certain caterpillars like bollworms. Herbicide tolerance and vitamin A (Golden Rice) are different traits.
+b: Herbicide tolerance is a different trait (like in HT cotton, not approved).
+c: Drought tolerance is a different trait.
+d: Vitamin A enrichment is Golden Rice.
+
+? Which is the most common cause of antimicrobial resistance?
+a) Overuse and misuse of antibiotics
+b) Vaccination
+c) Clean water
+d) Exercise
+= a
+> Taking antibiotics without need, not finishing courses and using them in animal farming help bacteria evolve resistance. India has a National Action Plan on AMR.
+b: Vaccines reduce infections and antibiotic need.
+c: Clean water reduces infections.
+d: Exercise is not related.
+
+? Which organ is mainly affected by hepatitis?
+a) Liver
+b) Lungs
+c) Kidneys
+d) Heart
+= a
+> Hepatitis means inflammation of the liver, often caused by hepatitis viruses (A, B, C, D, E).
+b: The lungs are affected by TB and pneumonia.
+c: The kidneys are affected by nephritis.
+d: The heart is affected by cardiac diseases.
+
+? Which instrument measures atmospheric pressure?
+a) Barometer
+b) Hygrometer
+c) Anemometer
+d) Seismograph
+= a
+> A barometer measures air pressure; a falling reading often signals stormy weather.
+b: A hygrometer measures humidity.
+c: An anemometer measures wind speed.
+d: A seismograph records earthquakes.
+
+? The process by which plants lose water through leaves is called:
+a) Transpiration
+b) Respiration
+c) Photosynthesis
+d) Germination
+= a
+> Plants lose water vapour through stomata in transpiration, which helps pull water up from roots.
+b: Respiration releases energy from food.
+c: Photosynthesis makes food.
+d: Germination is the sprouting of seeds.
+
+## More science
+? Which of the following is a renewable source of energy?
+a) Biomass
+b) Coal
+c) Natural gas
+d) Uranium
+= a
+> Biomass (crop waste, wood, dung) can be renewed within human time spans. Coal, gas and uranium are finite.
+b: Coal is a fossil fuel.
+c: Natural gas is a fossil fuel.
+d: Uranium is a finite mineral.
+
+? Ethanol blending of 20% in petrol (E20) was achieved by India in:
+a) 2025
+b) 2030
+c) 2018
+d) 2022
+= a
+> India reached about 20% ethanol blending in petrol in 2025, five years ahead of the original 2030 target. Ethanol comes from sugarcane and grains.
+b: 2030 was the original target year.
+c: 2018 saw the National Biofuel Policy.
+d: 2022 saw 10% blending.
+
+? Which radioactive element is used in India's fast breeder reactors as fuel along with plutonium?
+a) Uranium-238 (as fertile material)
+b) Radium
+c) Polonium
+d) Iodine-131
+= a
+> Fast breeders use mixed plutonium-uranium oxide; U-238 in the blanket breeds more plutonium. Later, thorium will breed U-233.
+b: Radium is not a reactor fuel.
+c: Polonium is not a reactor fuel.
+d: Iodine-131 is used in medicine.
+
+? Which part of the human eye controls the amount of light entering?
+a) Iris and pupil
+b) Retina
+c) Cornea
+d) Lens
+= a
+> The iris adjusts the size of the pupil to control light. The retina has the light-sensitive cells.
+b: The retina receives the image.
+c: The cornea bends light first.
+d: The lens focuses light.
+
+? Myopia (short-sightedness) is corrected using:
+a) Concave lens
+b) Convex lens
+c) Cylindrical lens
+d) Bifocal lens only
+= a
+> In myopia the image forms in front of the retina; a concave (diverging) lens corrects it.
+b: A convex lens corrects hypermetropia.
+c: A cylindrical lens corrects astigmatism.
+d: Bifocals are for presbyopia.
+
+? Which hormone is called the "emergency hormone"?
+a) Adrenaline
+b) Insulin
+c) Thyroxine
+d) Melatonin
+= a
+> Adrenaline from the adrenal glands prepares the body for "fight or flight", raising heart rate and blood sugar.
+b: Insulin lowers blood sugar.
+c: Thyroxine controls metabolism.
+d: Melatonin controls sleep.
+
+? The Kudankulam nuclear power plant was built with the help of:
+a) Russia
+b) France
+c) USA
+d) Canada
+= a
+> Kudankulam (Tamil Nadu) has Russian VVER-1000 reactors under an India-Russia agreement.
+b: France has a project proposed at Jaitapur.
+c: The USA's Westinghouse is linked to Kovvada (AP).
+d: Canada helped with early reactors like Rawatbhata (RAPS-1).
+
+? Which planned nuclear plant in Andhra Pradesh is linked with US firm Westinghouse?
+a) Kovvada (Srikakulam)
+b) Tarapur
+c) Kaiga
+d) Narora
+= a
+> Kovvada in Srikakulam district is planned for six Westinghouse AP1000 reactors.
+b: Tarapur is in Maharashtra.
+c: Kaiga is in Karnataka.
+d: Narora is in Uttar Pradesh.
+
+? Which is the largest planet in the solar system?
+a) Saturn
+b) Jupiter
+c) Neptune
+d) Earth
+= b
+> Jupiter is the largest planet, more than 11 times Earth's diameter, with dozens of moons.
+a: Saturn is the second largest.
+c: Neptune is much smaller.
+d: Earth is much smaller.
+
+? The "Bharatiya Antariksh Station" is planned to be operational by:
+a) 2035
+b) 2027
+c) 2047
+d) 2030 fully
+= a
+> India plans its own space station, Bharatiya Antariksh Station, by 2035, with the first module earlier, and an Indian on the Moon by 2040.
+b: 2027 is too early.
+c: 2047 is too late.
+d: Only the first module is planned around 2028; full operation by 2035.
+
+? Vaccines work by:
+a) Training the immune system to recognise a pathogen
+b) Killing all bacteria in the body
+c) Replacing blood cells
+d) Increasing body temperature
+= a
+> A vaccine exposes the immune system to a harmless form or part of a pathogen, so it makes antibodies and memory cells.
+b: Vaccines do not kill all bacteria; antibiotics kill bacteria.
+c: They do not replace blood cells.
+d: Mild fever can be a side effect, not the mechanism.
