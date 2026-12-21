@@ -1,0 +1,1126 @@
+## Number series
+
+? Find the next number: 2, 6, 12, 20, 30, 42, ?
+a) 58
+b) 60
+c) 54
+d) 56
+= d
+> The differences are 4, 6, 8, 10, 12, so the next is 14: 42 + 14 = 56. Each term is n(n+1): 7 x 8 = 56.
+a: 58 adds 16; the next difference is 14.
+b: 60 adds 18, skipping the pattern.
+c: 54 adds 12 again; the differences keep rising by 2.
+
+? Find the next number: 3, 9, 27, 81, ?
+a) 189
+b) 162
+c) 324
+d) 243
+= d
+> Each term is multiplied by 3: 81 x 3 = 243 (powers of 3).
+a: 189 adds 108, which is not the rule.
+b: 162 doubles 81; the rule is multiply by 3.
+c: 324 multiplies by 4.
+
+? Find the missing number: 1, 4, 9, 16, ?, 36
+a) 24
+b) 25
+c) 20
+d) 26
+= b
+> These are squares: 1, 4, 9, 16, 25, 36. Differences are 3, 5, 7, 9, 11.
+a: 24 is not a perfect square.
+c: 20 adds 4, but differences are odd numbers 3, 5, 7, 9.
+d: 26 is one more than the square.
+
+? Find the next number: 5, 11, 23, 47, ?
+a) 71
+b) 94
+c) 95
+d) 96
+= c
+> Each term is twice the previous plus 1: 47 x 2 + 1 = 95.
+a: 71 adds 24 again; the rule is x2 + 1.
+b: 94 doubles 47 but forgets to add 1.
+d: 96 adds 49.
+
+? Find the wrong number in the series: 2, 5, 10, 17, 26, 38, 50
+a) 38
+b) 17
+c) 50
+d) 26
+= a
+> Each term is n squared + 1: 2, 5, 10, 17, 26, 37, 50. So 38 should be 37.
+b: 17 = 4 squared + 1 fits.
+c: 50 = 7 squared + 1 fits.
+d: 26 = 5 squared + 1 fits the rule.
+
+? Find the next number: 1, 1, 2, 3, 5, 8, 13, ?
+a) 26
+b) 20
+c) 18
+d) 21
+= d
+> This is the Fibonacci series: 8 + 13 = 21.
+a: 26 doubles 13.
+b: 20 adds 7; each term is the sum of the two before it.
+c: 18 adds 5 only.
+
+? Find the next number: 100, 96, 87, 71, ?
+a) 40
+b) 55
+c) 46
+d) 50
+= c
+> The differences are 4, 9, 16, so the next is 25: 71 - 25 = 46.
+a: 40 subtracts 31.
+b: 55 subtracts 16; the gaps are squares 4, 9, 16, 25.
+d: 50 subtracts 21.
+
+? Find the next letter group: AZ, BY, CX, DW, ?
+a) EX
+b) EV
+c) EU
+d) FV
+= b
+> The first letters go A, B, C, D, E and the second go Z, Y, X, W, V. So the answer is EV.
+a: EX repeats X.
+c: EU breaks the pattern; the second letter goes back one step: W to V.
+d: FV skips E.
+
+? Find the next number: 7, 14, 28, 56, ?
+a) 112
+b) 128
+c) 102
+d) 84
+= a
+> Each term doubles: 56 x 2 = 112.
+b: 128 is a power of 2, not double 56.
+c: 102 adds 46.
+d: 84 adds 28; the rule is doubling.
+
+? Find the next number: 0, 6, 24, 60, 120, ?
+a) 240
+b) 180
+c) 210
+d) 200
+= c
+> Terms are n cubed minus n: 1-1, 8-2, 27-3, 64-4, 125-5, 216-6 = 210.
+a: 240 doubles 120.
+b: 180 adds 60; differences are 6, 18, 36, 60, 90.
+d: 200 adds 80.
+
+? Find the next number: 4, 8, 6, 12, 10, 20, ?
+a) 22
+b) 18
+c) 40
+d) 16
+= b
+> The pattern is x2, -2, x2, -2: 20 - 2 = 18.
+a: 22 adds 2 instead of subtracting.
+c: 40 doubles 20; the pattern alternates x2 and -2.
+d: 16 subtracts 4.
+
+? Find the missing term: B, E, H, K, ?
+a) N
+b) O
+c) M
+d) L
+= a
+> Each letter moves 3 places: B(2), E(5), H(8), K(11), N(14).
+b: O is 4 steps after K.
+c: M is only 2 steps after K; each step is 3 letters.
+d: L is 1 step after K.
+
+## Percentages
+
+? If 20% of a number is 50, what is 35% of that number?
+a) 70
+b) 85
+c) 90
+d) 87.5
+= d
+> 20% of N = 50, so N = 250. 35% of 250 = 87.5.
+a: 70 is 35% of 200, but the number is 250.
+b: 85 is a rough guess, not exact.
+c: 90 is 36% of 250.
+
+? A price rises by 20% and then falls by 20%. The net change is:
+a) 4% decrease
+b) 2% decrease
+c) No change
+d) 4% increase
+= a
+> Net change = 20 - 20 - (20 x 20)/100 = -4%. Example: 100 to 120 to 96.
+b: 2% is the wrong size; the formula gives a 4% fall.
+c: No change is wrong; the fall is on a bigger base.
+d: The net is a fall, not a rise.
+
+? A student needs 40% to pass. He gets 160 marks and fails by 40 marks. The maximum marks are:
+a) 450
+b) 600
+c) 400
+d) 500
+= d
+> Pass marks = 160 + 40 = 200 = 40% of the total, so total = 200/0.4 = 500.
+a: 450 x 40% = 180, not 200.
+b: 600 x 40% = 240, too high.
+c: 400 x 40% = 160, which ignores the 40 marks he failed by.
+
+? If A's salary is 25% more than B's, B's salary is less than A's by:
+a) 25%
+b) 20%
+c) 15%
+d) 30%
+= b
+> If B = 100, A = 125. B is 25 less than 125, which is 25/125 = 20%.
+a: 25% uses the wrong base; compare with A's salary.
+c: 15% is too low.
+d: 30% is too high.
+
+? The population of a town is 10,000. It grows 10% a year. What will it be after 2 years?
+a) 12,210
+b) 12,100
+c) 11,000
+d) 12,000
+= b
+> 10,000 x 1.1 x 1.1 = 12,100.
+a: 12,210 adds 1% extra by mistake.
+c: 11,000 is only one year's growth.
+d: 12,000 uses simple growth; growth compounds.
+
+? In an election between two candidates, the winner got 60% of valid votes and won by 1,200 votes. Total valid votes were:
+a) 4,800
+b) 5,000
+c) 7,200
+d) 6,000
+= d
+> The margin is 60% - 40% = 20% of valid votes = 1,200, so total = 6,000.
+a: 4,800 gives a margin of 960.
+b: 5,000 gives a margin of 1,000.
+c: 7,200 gives a margin of 1,440.
+
+? If the price of sugar rises by 25%, by what percent must a family cut its consumption to keep spending the same?
+a) 15%
+b) 33.3%
+c) 25%
+d) 20%
+= d
+> Cut = 25/(100+25) x 100 = 20%.
+a: 15% is too little.
+b: 33.3% applies to a 50% rise.
+c: 25% uses the old price as base.
+
+? What percent of 2 hours is 18 minutes?
+a) 12%
+b) 9%
+c) 15%
+d) 18%
+= c
+> 18 / 120 x 100 = 15%.
+a: 12% uses 150 minutes.
+b: 9% uses 200 minutes.
+d: 18% treats 18 minutes as out of 100.
+
+## Profit and loss
+
+? An article bought for Rs 800 is sold for Rs 1,000. The profit percent is:
+a) 20%
+b) 25%
+c) 30%
+d) 200%
+= b
+> Profit = 200; profit % = 200/800 x 100 = 25%.
+a: 20% divides profit by selling price; use cost price.
+c: 30% is too high.
+d: 200% confuses the rupee profit with the percent.
+
+? A shopkeeper marks goods 40% above cost and gives a 25% discount. His profit percent is:
+a) 15%
+b) 0%
+c) 10%
+d) 5%
+= d
+> If cost is 100, marked price = 140, selling price = 140 x 0.75 = 105, so profit = 5%.
+a: 15% simply subtracts 25 from 40.
+b: There is a small profit.
+c: 10% is a rough guess.
+
+? By selling 12 pens, a man loses the selling price of 4 pens. His loss percent is:
+a) 25%
+b) 20%
+c) 40%
+d) 33.3%
+= a
+> CP of 12 = SP of 16, so CP of 1 : SP of 1 = 16 : 12. Loss = 4/16 = 25%.
+b: 20% is the wrong base.
+c: 40% is too high.
+d: 33.3% divides by selling price; use cost price.
+
+? Two successive discounts of 10% and 20% equal a single discount of:
+a) 30%
+b) 25%
+c) 32%
+d) 28%
+= d
+> Net = 10 + 20 - (10 x 20)/100 = 28%. Example: 100 to 90 to 72.
+a: 30% just adds the two; the second is on a lower price.
+b: 25% is too low.
+c: 32% is too high.
+
+? A dishonest dealer sells at cost price but uses a 900 g weight for 1 kg. His gain percent is:
+a) 12.5%
+b) 10%
+c) 9%
+d) 11.11%
+= d
+> Gain = 100/900 x 100 = 11.11%.
+a: 12.5% is too high.
+b: 10% uses 1,000 as the base; use 900.
+c: 9% is too low.
+
+? If cost price is 80% of selling price, the profit percent is:
+a) 25%
+b) 20%
+c) 15%
+d) 80%
+= a
+> If SP = 100, CP = 80, profit = 20, profit % = 20/80 = 25%.
+b: 20% uses selling price as the base.
+c: 15% is too low.
+d: 80% confuses the ratio with profit.
+
+? A man sold two cows for Rs 9,900 each, gaining 10% on one and losing 10% on the other. Overall he:
+a) Lost 1%
+b) Neither gained nor lost
+c) Gained 1%
+d) Lost 2%
+= a
+> When two items sell at the same price with x% gain and x% loss, there is always a loss of x squared/100 = 1%.
+b: Equal percents on equal SPs always give a loss.
+c: He loses, because the loss is on a higher cost.
+d: The loss is 1%, not 2%.
+
+? An item is sold at a profit of 20%. Had it been sold for Rs 60 more, profit would be 30%. Its cost price is:
+a) Rs 600
+b) Rs 700
+c) Rs 400
+d) Rs 500
+= a
+> The extra 10% of CP = Rs 60, so CP = Rs 600.
+b: Rs 700 x 10% = 70.
+c: Rs 400 x 10% = 40.
+d: Rs 500 x 10% = 50, not 60.
+
+## Simple and compound interest
+
+? Simple interest on Rs 5,000 at 8% a year for 3 years is:
+a) Rs 1,200
+b) Rs 1,500
+c) Rs 1,298.56
+d) Rs 1,000
+= a
+> SI = P x R x T / 100 = 5000 x 8 x 3 / 100 = 1,200.
+b: Rs 1,500 uses 10%.
+c: Rs 1,298.56 is compound interest.
+d: Rs 1,000 uses 2.5 years.
+
+? Compound interest on Rs 10,000 at 10% a year for 2 years is:
+a) Rs 1,100
+b) Rs 2,100
+c) Rs 2,200
+d) Rs 2,000
+= b
+> Amount = 10,000 x 1.1 x 1.1 = 12,100, so CI = 2,100.
+a: Rs 1,100 is not two years' interest.
+c: Rs 2,200 adds too much.
+d: Rs 2,000 is simple interest.
+
+? The difference between CI and SI on Rs 20,000 for 2 years at 5% is:
+a) Rs 50
+b) Rs 100
+c) Rs 25
+d) Rs 500
+= a
+> Difference for 2 years = P (R/100) squared = 20,000 x 0.0025 = 50.
+b: Rs 100 doubles the formula.
+c: Rs 25 halves it.
+d: Rs 500 is far too high.
+
+? In how many years will a sum double at 12.5% simple interest?
+a) 10 years
+b) 12 years
+c) 8 years
+d) 6 years
+= c
+> To double, SI = P, so 100% / 12.5% = 8 years.
+a: 10 years gives 125%.
+b: 12 years gives 150%.
+d: 6 years gives only 75% interest.
+
+? A sum becomes Rs 6,600 in 2 years and Rs 7,200 in 4 years at simple interest. The sum is:
+a) Rs 5,000
+b) Rs 6,300
+c) Rs 6,000
+d) Rs 5,400
+= c
+> Interest for 2 years = 600, so for 2 years from the start = 600; sum = 6,600 - 600 = 6,000.
+a: Rs 5,000 does not fit.
+b: Rs 6,300 is the 1-year amount.
+d: Rs 5,400 subtracts too much.
+
+? At what rate of compound interest will Rs 1,000 become Rs 1,331 in 3 years?
+a) 10%
+b) 9%
+c) 11%
+d) 33.1%
+= a
+> 1,331/1,000 = 1.331 = 1.1 cubed, so the rate is 10%.
+b: 9% gives about 1,295.
+c: 11% is the cube root confused with 1.331.
+d: 33.1% is the total gain, not the yearly rate.
+
+? A sum at simple interest becomes 3 times itself in 10 years. The rate is:
+a) 20%
+b) 15%
+c) 10%
+d) 30%
+= a
+> Interest = 2P in 10 years, so rate = 200/10 = 20%.
+b: 15% gives 2.5 times.
+c: 10% only doubles in 10 years.
+d: 30% assumes interest is 3 times the sum.
+
+? Rs 8,000 at 5% compound interest, compounded yearly, for 2 years gives an amount of:
+a) Rs 8,800
+b) Rs 8,820
+c) Rs 8,840
+d) Rs 9,000
+= b
+> 8,000 x 1.05 x 1.05 = 8,820.
+a: Rs 8,800 is simple interest.
+c: Rs 8,840 adds too much.
+d: Rs 9,000 is too high.
+
+## Ratio, ages and averages
+
+? Divide Rs 1,800 between A and B in the ratio 4 : 5. A's share is:
+a) Rs 800
+b) Rs 1,000
+c) Rs 720
+d) Rs 900
+= a
+> A gets 4/9 of 1,800 = 800.
+b: Rs 1,000 is B's share.
+c: Rs 720 uses 4/10.
+d: Rs 900 is an equal split.
+
+? If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C is:
+a) 4 : 6 : 5
+b) 8 : 12 : 15
+c) 2 : 3 : 5
+d) 8 : 12 : 10
+= b
+> Make B equal: A : B = 8 : 12, B : C = 12 : 15, so A : B : C = 8 : 12 : 15.
+a: 4 : 6 : 5 makes B : C = 6 : 5.
+c: 2 : 3 : 5 does not match B : C = 4 : 5.
+d: 8 : 12 : 10 makes B : C = 6 : 5.
+
+? The average of 5 numbers is 20. If one number is removed, the average becomes 18. The removed number is:
+a) 20
+b) 28
+c) 2
+d) 22
+= b
+> Sum of 5 = 100, sum of 4 = 72, removed = 28.
+a: 20 is the old average, not the removed number.
+c: 2 is the change in average.
+d: 22 is too low.
+
+? The average age of a class of 30 is 15 years. If the teacher's age is added, the average rises by 1. The teacher's age is:
+a) 45 years
+b) 46 years
+c) 16 years
+d) 31 years
+= b
+> New sum = 31 x 16 = 496, old sum = 450, teacher = 46.
+a: 45 misses the teacher's own share.
+c: 16 is the new average.
+d: 31 forgets the 30 students' extra year each.
+
+? A father is 3 times as old as his son. After 15 years, he will be twice as old. The son's present age is:
+a) 10 years
+b) 12 years
+c) 15 years
+d) 20 years
+= c
+> 3x + 15 = 2(x + 15), so x = 15. Father 45; after 15 years, 60 and 30.
+a: With 10, father 30; in 15 years 45 and 25, not double.
+b: With 12, father 36; in 15 years 51 and 27.
+d: With 20, father 60; in 15 years 75 and 35.
+
+? Two numbers are in the ratio 3 : 5. If 9 is subtracted from each, the ratio becomes 12 : 23. The smaller number is:
+a) 33
+b) 27
+c) 55
+d) 30
+= a
+> (3x - 9)/(5x - 9) = 12/23, so 69x - 207 = 60x - 108, x = 11. Smaller = 33.
+b: 27 gives 18 : 36 = 1 : 2.
+c: 55 is the larger number.
+d: 30 gives 21 : 41.
+
+? The ratio of boys to girls in a class is 7 : 5. If there are 60 students, the number of girls is:
+a) 25
+b) 30
+c) 20
+d) 35
+= a
+> Girls = 5/12 x 60 = 25.
+b: 30 is half the class.
+c: 20 uses 1/3.
+d: 35 is the number of boys.
+
+## Time and work
+
+? A can do a job in 10 days and B in 15 days. Together they finish it in:
+a) 6 days
+b) 5 days
+c) 25 days
+d) 12.5 days
+= a
+> Work per day = 1/10 + 1/15 = 1/6, so 6 days.
+b: 5 days is too fast.
+c: 25 adds the days.
+d: 12.5 is the average, not the combined time.
+
+? A and B together can do a work in 12 days; A alone in 20 days. B alone will take:
+a) 30 days
+b) 8 days
+c) 24 days
+d) 32 days
+= a
+> B's rate = 1/12 - 1/20 = 1/30, so 30 days.
+b: 8 subtracts the days; subtract the rates.
+c: 24 is a guess.
+d: 32 adds the days.
+
+? 12 men can finish a work in 18 days. How many days will 8 men take?
+a) 12 days
+b) 30 days
+c) 27 days
+d) 24 days
+= c
+> Men x days is constant: 12 x 18 = 216 = 8 x 27.
+a: 12 assumes fewer men work faster.
+b: 30 is too high.
+d: 24 is too low.
+
+? A pipe fills a tank in 6 hours and another empties it in 9 hours. With both open, the tank fills in:
+a) 15 hours
+b) 3 hours
+c) 7.5 hours
+d) 18 hours
+= d
+> Net rate = 1/6 - 1/9 = 1/18, so 18 hours.
+a: 15 adds the hours.
+b: 3 subtracts the hours.
+c: 7.5 is the average.
+
+? A is twice as efficient as B. Together they finish a job in 14 days. A alone would take:
+a) 28 days
+b) 42 days
+c) 21 days
+d) 7 days
+= c
+> Let B's rate be 1 unit, A's 2 units. Total work = 3 x 14 = 42 units. A alone: 42/2 = 21 days.
+a: 28 days is not A's time; it is a wrong guess.
+b: 42 days is B's time.
+d: 7 days is too fast.
+
+? If 5 men or 8 women can do a work in 20 days, how long will 10 men and 4 women take?
+a) 10 days
+b) 6 days
+c) 8 days
+d) 12 days
+= c
+> 5 men = 8 women, so 1 man = 1.6 women. 10 men + 4 women = 20 women. 8 women take 20 days, so 20 women take 8 days.
+a: 10 days ignores the women.
+b: 6 days is too fast.
+d: 12 days is too slow.
+
+? A can do a piece of work in 8 days. He works for 2 days and then B finishes the rest in 9 days. B alone would take:
+a) 18 days
+b) 10 days
+c) 9 days
+d) 12 days
+= d
+> A does 2/8 = 1/4. B does 3/4 in 9 days, so the whole job in 12 days.
+a: 18 days doubles wrongly.
+b: 10 days is a guess.
+c: 9 days is only for the remaining three-quarters.
+
+? Pipes A and B fill a tank in 20 and 30 minutes. Both are opened together. The tank is full in:
+a) 12 minutes
+b) 25 minutes
+c) 10 minutes
+d) 50 minutes
+= a
+> 1/20 + 1/30 = 1/12, so 12 minutes.
+b: 25 is the average.
+c: 10 is too fast.
+d: 50 adds the times.
+
+## Speed, distance and time
+
+? A speed of 72 km/h equals:
+a) 72 m/s
+b) 25 m/s
+c) 20 m/s
+d) 18 m/s
+= c
+> Multiply km/h by 5/18: 72 x 5/18 = 20 m/s.
+a: 72 m/s skips the conversion.
+b: 25 m/s is 90 km/h.
+d: 18 m/s is 64.8 km/h.
+
+? A car goes from A to B at 40 km/h and returns at 60 km/h. Its average speed is:
+a) 45 km/h
+b) 48 km/h
+c) 50 km/h
+d) 52 km/h
+= b
+> Average speed = 2 x 40 x 60 / (40 + 60) = 48 km/h.
+a: 45 is too low.
+c: 50 is the simple average; use the harmonic mean for equal distances.
+d: 52 is too high.
+
+? A train 150 m long passes a pole in 10 seconds. Its speed is:
+a) 54 km/h
+b) 45 km/h
+c) 60 km/h
+d) 15 km/h
+= a
+> Speed = 150/10 = 15 m/s = 15 x 18/5 = 54 km/h.
+b: 45 km/h is 12.5 m/s.
+c: 60 km/h is 16.7 m/s.
+d: 15 is in m/s; convert to km/h.
+
+? A train 200 m long running at 72 km/h crosses a platform 300 m long in:
+a) 20 seconds
+b) 15 seconds
+c) 25 seconds
+d) 10 seconds
+= c
+> Distance = 200 + 300 = 500 m; speed = 20 m/s; time = 25 s.
+a: 20 s uses a wrong total distance.
+b: 15 s counts only the platform.
+d: 10 s counts only the train's length.
+
+? Two trains 100 m and 120 m long run in opposite directions at 50 km/h and 40 km/h. They cross each other in:
+a) 8.8 seconds
+b) 10 seconds
+c) 4.4 seconds
+d) 22 seconds
+= a
+> Relative speed = 90 km/h = 25 m/s; distance = 220 m; time = 8.8 s.
+b: 10 s is a rough guess.
+c: 4.4 s halves the answer.
+d: 22 s uses the difference of speeds; for opposite directions, add.
+
+? A boat goes 24 km downstream in 2 hours and the same distance upstream in 3 hours. The speed of the stream is:
+a) 4 km/h
+b) 2 km/h
+c) 10 km/h
+d) 5 km/h
+= b
+> Downstream = 12 km/h, upstream = 8 km/h. Stream = (12 - 8)/2 = 2 km/h.
+a: 4 km/h is the difference, not half of it.
+c: 10 km/h is the boat's speed in still water.
+d: 5 km/h is a guess.
+
+? Walking at 3/4 of his usual speed, a man reaches 20 minutes late. His usual time is:
+a) 80 minutes
+b) 40 minutes
+c) 15 minutes
+d) 60 minutes
+= d
+> At 3/4 speed time becomes 4/3, so extra 1/3 of usual time = 20 minutes, usual time = 60 minutes.
+a: 80 is the new (late) time.
+b: 40 is too low.
+c: 15 is far too low.
+
+? A thief runs at 8 km/h. A policeman starts chasing 10 minutes later at 10 km/h. He catches the thief after:
+a) 40 minutes
+b) 10 minutes
+c) 50 minutes
+d) 30 minutes
+= a
+> Head start = 8 x 10/60 = 4/3 km. Relative speed 2 km/h. Time = (4/3)/2 h = 40 minutes.
+b: 10 minutes is just the head start.
+c: 50 counts from when the thief started.
+d: 30 minutes is too short.
+
+? Two cyclists start from the same place in opposite directions at 12 km/h and 18 km/h. After how long will they be 75 km apart?
+a) 3 hours
+b) 2 hours
+c) 2.5 hours
+d) 12.5 hours
+= c
+> They separate at 30 km/h, so 75/30 = 2.5 hours.
+a: 3 hours gives 90 km.
+b: 2 hours gives 60 km.
+d: 12.5 uses the difference of speeds.
+
+## Clocks and calendars
+
+? The angle between the hour and minute hands at 3:40 is:
+a) 140°
+b) 120°
+c) 150°
+d) 130°
+= d
+> Angle = |30H - 5.5M| = |90 - 220| = 130°.
+a: 140° adds instead of subtracting.
+b: 120° ignores the hour hand's movement.
+c: 150° is the angle at 5:00.
+
+? How many times do the hands of a clock coincide in a day (24 hours)?
+a) 11
+b) 22
+c) 12
+d) 24
+= b
+> The hands coincide 11 times in 12 hours (once between 11 and 1), so 22 times in a day.
+a: 11 is only for 12 hours.
+c: 12 is per 12 hours if counted wrongly.
+d: 24 counts one per hour; they meet only 11 times in 12 hours.
+
+? At what time between 4 and 5 o'clock will the hands be together?
+a) 22 minutes past 4
+b) 24 minutes past 4
+c) 20 minutes past 4
+d) 21 9/11 minutes past 4
+= d
+> Minute hand gains 5.5° a minute; at 4:00 the gap is 120°. Time = 120/5.5 = 21 9/11 minutes.
+a: 22 minutes passes the meeting point.
+b: 24 minutes is too late.
+c: At 4:20 the hour hand has moved ahead.
+
+? If 1 January 2026 was a Thursday, what day was 1 January 2027?
+a) Thursday
+b) Saturday
+c) Wednesday
+d) Friday
+= d
+> 2026 has 365 days = 52 weeks + 1 day, so the day moves one ahead: Friday.
+a: A year of 365 days moves the day by one.
+b: Saturday adds 2 days; 2026 is not a leap year.
+c: The day moves forward, not back.
+
+? Which of the following years is a leap year?
+a) 2026
+b) 2000
+c) 2100
+d) 1900
+= b
+> A century year is a leap year only if divisible by 400; 2000 qualifies.
+a: 2026 is not divisible by 4.
+c: 2100 is not divisible by 400.
+d: 1900 is a century year not divisible by 400.
+
+? On what day of the week was 15 August 1947?
+a) Saturday
+b) Thursday
+c) Friday
+d) Monday
+= c
+> Counting odd days (or checking the calendar), 15 August 1947 was a Friday.
+a: Saturday is one day ahead.
+b: Thursday is one day off.
+d: Monday is wrong.
+
+? How many odd days are there in a leap year?
+a) 3
+b) 2
+c) 0
+d) 1
+= b
+> 366 days = 52 weeks + 2 days, so 2 odd days.
+a: 3 is too many.
+c: 0 would need a multiple of 7 days.
+d: 1 odd day is for an ordinary year.
+
+? A clock shows 8:30. If you look at it in a mirror, the time seen is:
+a) 4:30
+b) 8:30
+c) 3:30
+d) 3:00
+= c
+> Mirror time = 11:60 - 8:30 = 3:30.
+a: 4:30 subtracts from 12:00 wrongly.
+b: A mirror reverses the image.
+d: 3:00 drops the minutes.
+
+## Number system
+
+? What is the LCM of 12, 18 and 30?
+a) 360
+b) 180
+c) 90
+d) 6
+= b
+> 12 = 2 squared x 3, 18 = 2 x 3 squared, 30 = 2 x 3 x 5. LCM = 4 x 9 x 5 = 180.
+a: 360 is a common multiple but not the least.
+c: 90 is not divisible by 12.
+d: 6 is the HCF.
+
+? What is the HCF of 84 and 126?
+a) 14
+b) 21
+c) 252
+d) 42
+= d
+> 84 = 2 x 42 and 126 = 3 x 42, so HCF = 42.
+a: 14 is a common factor but not the highest.
+b: 21 is a common factor but not the highest.
+c: 252 is the LCM.
+
+? What is the unit digit of 7 to the power 95?
+a) 7
+b) 9
+c) 1
+d) 3
+= d
+> Unit digits of powers of 7 repeat 7, 9, 3, 1. 95 = 4 x 23 + 3, so the digit is 3.
+a: 7 is the unit digit for powers 1, 5, 9...
+b: 9 is for powers 2, 6, 10...
+c: 1 is for powers 4, 8, 12...
+
+? Which of the following numbers is divisible by 11?
+a) 35,816
+b) 35,817
+c) 48,313
+d) 12,345
+= a
+> Rule: (sum of digits in odd places from the right) - (sum in even places) must be 0 or a multiple of 11. For 35816: (6 + 8 + 3) - (1 + 5) = 11, so it is divisible.
+b: 35,817 leaves remainder 1 when divided by 11.
+c: 48,313 leaves a remainder when divided by 11.
+d: 12,345 leaves remainder 3 when divided by 11.
+
+? The sum of the first 20 odd numbers is:
+a) 200
+b) 420
+c) 400
+d) 210
+= c
+> The sum of the first n odd numbers is n squared = 400.
+a: 200 is not the formula n squared.
+b: 420 is the sum of the first 20 even numbers.
+d: 210 is the sum of 1 to 20.
+
+? If the product of two numbers is 1,500 and their HCF is 10, their LCM is:
+a) 15
+b) 150
+c) 1500
+d) 100
+= b
+> HCF x LCM = product, so LCM = 1500/10 = 150.
+a: 15 divides by 100.
+c: 1,500 is the product.
+d: 100 is a guess.
+
+## Coding and decoding
+
+? If CAT is written as DBU, how is DOG written?
+a) DPH
+b) EPH
+c) FQI
+d) EPG
+= b
+> Each letter moves one step forward: D to E, O to P, G to H.
+a: DPH does not shift D.
+c: FQI shifts by 2.
+d: EPG does not shift G.
+
+? If MANGO is coded as NBOHP, how is APPLE coded?
+a) BPPMF
+b) BQQME
+c) BQQMF
+d) ZOOKD
+= c
+> Each letter moves one step forward: A-B, P-Q, P-Q, L-M, E-F.
+a: BPPMF misses the P shifts.
+b: BQQME does not shift the last letter.
+d: ZOOKD shifts backwards.
+
+? In a code, 'sky is blue' is 'ta na pa' and 'blue is good' is 'na ka pa'. What is the code for 'sky'?
+a) ta
+b) ka
+c) pa
+d) na
+= a
+> Words common to both are 'is' and 'blue', with codes na and pa. So 'sky' = ta and 'good' = ka.
+b: ka stands for 'good'.
+c: pa is common to both.
+d: na is common to both and stands for 'is' or 'blue'.
+
+? If TEACHER is written as REHCAET, how is STUDENT written?
+a) TNEDUTS
+b) TUDENTS
+c) TNEDUST
+d) STUDENT
+= a
+> The word is written in reverse order.
+b: TUDENTS only moves one letter.
+c: TNEDUST swaps the last letters.
+d: The word must be reversed.
+
+? If CAB = 6 (sum of letter positions), what is BAD?
+a) 6
+b) 10
+c) 7
+d) 8
+= c
+> B = 2, A = 1, D = 4, so BAD = 7.
+a: 6 is CAB's value.
+b: 10 is a guess.
+d: 8 is one too many.
+
+? If in a code language, 1 = A, 2 = B, ..., what does 8-5-12-16 spell?
+a) HFLP
+b) HELP
+c) GELP
+d) HELO
+= b
+> 8 = H, 5 = E, 12 = L, 16 = P.
+a: 5 is E, not F.
+c: 8 is H, not G.
+d: 16 is P, not O (15).
+
+## Directions and blood relations
+
+? Ravi walks 10 m north, turns right and walks 6 m, turns right and walks 10 m. How far is he from the start?
+a) 10 m
+b) 26 m
+c) 16 m
+d) 6 m
+= d
+> He ends 6 m east of the start, because the north and south walks cancel.
+a: 10 m is one leg of the walk.
+b: 26 m is the total walked.
+c: 16 m adds two legs.
+
+? A man faces north. He turns 90° clockwise, then 180° anticlockwise. Which way does he face now?
+a) East
+b) North
+c) South
+d) West
+= d
+> North to East (90° clockwise), then East to West (180°).
+a: East is after the first turn only.
+b: North is where he started.
+c: South would need another turn.
+
+? Starting from home, Sita goes 3 km east, then 4 km north. Her shortest distance from home is:
+a) 12 km
+b) 5 km
+c) 7 km
+d) 1 km
+= b
+> By Pythagoras, root (9 + 16) = 5 km.
+a: 12 km multiplies them.
+c: 7 km adds both legs.
+d: 1 km subtracts them.
+
+? Pointing to a man, Leela says, 'He is the son of my mother's only brother.' The man is Leela's:
+a) Uncle
+b) Cousin
+c) Brother
+d) Nephew
+= b
+> Her mother's only brother is her maternal uncle; his son is her cousin.
+a: The uncle is the man's father.
+c: Her brother would be her mother's son.
+d: A nephew is a sibling's son.
+
+? A is B's sister. C is B's mother. D is C's father. How is A related to D?
+a) Daughter
+b) Granddaughter
+c) Niece
+d) Grandmother
+= b
+> A is the daughter of C, and C is D's child, so A is D's granddaughter.
+a: A is C's daughter, not D's.
+c: A niece would be a sibling's child.
+d: This reverses the relation.
+
+? If P is the brother of Q, Q is the sister of R, and R is the father of S, how is P related to S?
+a) Uncle
+b) Father
+c) Grandfather
+d) Brother
+= a
+> P is a brother of R (through Q), so P is S's paternal uncle.
+b: R is S's father.
+c: P is of the same generation as R.
+d: P is in the generation above S.
+
+## Reasoning and data sufficiency
+
+? Statements: All pens are books. All books are tables. Conclusion: All pens are tables. This conclusion:
+a) Does not follow
+b) Cannot be decided
+c) Definitely follows
+d) Follows only if some tables are pens
+= c
+> Pens are within books, and books are within tables, so all pens are tables.
+a: It must follow, because the set of pens is inside books, which is inside tables.
+b: It can be decided from the two statements.
+d: No extra condition is needed.
+
+? Statements: Some cats are dogs. No dog is a rat. Which conclusion follows?
+a) Some cats are not rats
+b) Some rats are dogs
+c) No cat is a rat
+d) All cats are rats
+= a
+> The cats that are dogs cannot be rats, so at least some cats are not rats.
+b: This contradicts 'No dog is a rat'.
+c: Cats that are not dogs could be rats.
+d: Nothing supports this.
+
+? In a row of 40 students, Ravi is 15th from the left. What is his position from the right?
+a) 24th
+b) 26th
+c) 25th
+d) 15th
+= b
+> Position from right = 40 - 15 + 1 = 26.
+a: 24 subtracts 1 instead of adding.
+c: 25 forgets to add 1.
+d: 15 is his position from the left.
+
+? Question: What is the value of x? Statement I: x + y = 10. Statement II: x - y = 4. Which is enough to answer?
+a) Statement I alone
+b) Both statements together are needed
+c) Either statement alone
+d) Statement II alone
+= b
+> Together: 2x = 14, so x = 7. Alone, neither gives a unique x.
+a: One equation with two unknowns cannot give x.
+c: Neither works alone.
+d: One equation with two unknowns cannot give x.
+
+? Find the odd one out: 3, 5, 7, 9, 11
+a) 3
+b) 9
+c) 7
+d) 11
+= b
+> All except 9 are prime numbers; 9 = 3 x 3.
+a: 3 is prime.
+c: 7 is prime.
+d: 11 is prime.
+
+? Find the odd one out: Mercury, Venus, Moon, Mars
+a) Moon
+b) Mercury
+c) Venus
+d) Mars
+= a
+> The Moon is a natural satellite; the others are planets.
+b: Mercury is a planet.
+c: Venus is a planet.
+d: Mars is a planet.
+
+? Book is to Author as Statue is to:
+a) Sculptor
+b) Museum
+c) Painter
+d) Stone
+= a
+> An author creates a book; a sculptor creates a statue.
+b: A museum displays statues.
+c: A painter makes paintings.
+d: Stone is the material, not the maker.
+
+? In a class, 25 students like tea, 30 like coffee and 10 like both. If every student likes at least one, how many students are there?
+a) 45
+b) 55
+c) 35
+d) 65
+= a
+> Total = 25 + 30 - 10 = 45.
+b: 55 counts the 10 students twice.
+c: 35 subtracts too much.
+d: 65 adds the 10 again.
+
+## Data interpretation
+
+? A firm's sales (in Rs lakh) were 120 (2022), 150 (2023), 180 (2024) and 165 (2025). The percent growth from 2022 to 2023 was:
+a) 30%
+b) 25%
+c) 15%
+d) 20%
+= b
+> (150 - 120)/120 x 100 = 25%.
+a: 30% is the rise in lakh, not percent.
+c: 15% is too low.
+d: 20% uses 150 as the base.
+
+? Using the same data (120, 150, 180, 165), the average yearly sales were:
+a) 150
+b) 615
+c) 160
+d) 153.75
+= d
+> Total = 615; average = 615/4 = 153.75.
+a: 150 is the 2023 figure.
+b: 615 is the total.
+c: 160 is a rough guess.
+
+? Using the same data, in which year did sales fall compared with the year before?
+a) 2022
+b) 2024
+c) 2023
+d) 2025
+= d
+> Sales fell from 180 in 2024 to 165 in 2025.
+a: There is no earlier year to compare.
+b: Sales rose in 2024.
+c: Sales rose in 2023.
+
+? A pie chart shows a family's spending: food 40%, rent 25%, education 15%, others 20%. If monthly income is Rs 50,000, spending on education is:
+a) Rs 15,000
+b) Rs 10,000
+c) Rs 12,500
+d) Rs 7,500
+= d
+> 15% of 50,000 = 7,500.
+a: Rs 15,000 treats 15% as Rs 15,000.
+b: Rs 10,000 is 20%.
+c: Rs 12,500 is rent.
+
+? In a pie chart, what central angle represents 25% of the total?
+a) 45°
+b) 90°
+c) 25°
+d) 120°
+= b
+> 25% of 360° = 90°.
+a: 45° is 12.5%.
+c: 25° uses percent as degrees.
+d: 120° is one-third.
+
+? Ratio of male to female employees is 5 : 3, and there are 120 female employees. Total employees are:
+a) 200
+b) 360
+c) 240
+d) 320
+= d
+> 3 parts = 120, so 1 part = 40 and total 8 parts = 320.
+a: 200 counts only men.
+b: 360 is too high.
+c: 240 doubles the women.
+

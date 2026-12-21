@@ -11,7 +11,7 @@ Question format (blank line between questions):
   a: why a is wrong        one line for each of the three wrong options
 Run: python3 tools/mock_build.py, then python3 tools/normalize.py
 """
-import html, json, os, re, sys
+import hashlib, html, json, os, random, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUBJECTS = [
@@ -65,6 +65,14 @@ def parse(path):
                 assert q["w"][j], f"{where}: no reason why option {'abcd'[j]} is wrong"
         assert len(set(q["o"])) == 4, f"{where}: duplicate options"
         del q["line"]
+        # Shuffle options so the right answer is spread across A-D (fixed seed per question),
+        # except where an option refers to other options ("Both a and c", "None of these").
+        if not any(re.match(r"(both|none|all of|neither)\b", o, re.I) for o in q["o"]):
+            rnd = random.Random(hashlib.md5(q["q"].encode()).hexdigest())
+            order = list(range(4)); rnd.shuffle(order)
+            q["o"] = [q["o"][j] for j in order]
+            q["w"] = [q["w"][j] for j in order]
+            q["k"] = order.index(q["k"])
     return qs
 
 
@@ -82,7 +90,7 @@ def main():
         if not os.path.exists(src):
             continue
         qs = parse(src)
-        data = json.dumps({"id": sid + "-v1", "questions": qs}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        data = json.dumps({"id": sid + "-v2", "questions": qs}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
         body = (f'<div class="breadcrumbs"><a href="../index.html">Home</a> / <a href="index.html">Top 100 Tests</a> / {html.escape(name)}</div>'
                 f'<h1>{html.escape(name)}: Top {len(qs)} MCQ test</h1>'
                 f'<div class="syllabus-line">{html.escape(scope)}. APPSC Group-I Prelims level. These are <strong>practice questions written for this site</strong>, '
