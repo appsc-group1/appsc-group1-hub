@@ -121,6 +121,61 @@ def topic_extras(page_dir, relpath, s):
     return s.replace("</main>", tools + "</main>", 1)
 
 
+SITE_URL = "https://appsc-group1.github.io/appsc-group1-hub/"
+
+
+def _text(h):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
+
+
+def seo(relpath, s):
+    """Meta description, canonical URL and Open Graph tags for search engines and link previews."""
+    url = SITE_URL + ("" if relpath == "index.html" else relpath)
+    s = s.replace("&amp;amp;", "&amp;")
+    m = re.search(r"<title>(.*?)</title>", s, re.S)
+    title = _text(m.group(1)) if m else "APPSC Group 1 Hub"
+    m = re.search(r'<meta name="description" content="([^"]*)"', s)
+    if m:
+        desc = html.unescape(m.group(1))
+    else:
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
+        lead = re.search(r'<div class="syllabus-line">(.*?)</div>', s, re.S) or re.search(r"<main>.*?<p[^>]*>(.*?)</p>", s, re.S)
+        desc = (_text(h1.group(1)) + ". " if h1 else "") + (_text(lead.group(1)) if lead else "")
+        desc = "APPSC Group-I: " + desc if "APPSC" not in desc else desc
+        if len(desc) > 158:
+            desc = desc[:155].rsplit(" ", 1)[0] + "..."
+        s = s.replace("<title>", f'<meta name="description" content="{html.escape(desc, quote=True)}"><title>', 1)
+    s = re.sub(r'<link rel="canonical"[^>]*>|<meta property="og:[^"]+" content="[^"]*">', "", s)
+    og = (f'<link rel="canonical" href="{url}">'
+          f'<meta property="og:type" content="website"><meta property="og:site_name" content="APPSC Group 1 Hub">'
+          f'<meta property="og:title" content="{html.escape(title, quote=True)}">'
+          f'<meta property="og:description" content="{html.escape(desc, quote=True)}">'
+          f'<meta property="og:url" content="{url}">'
+          f'<meta property="og:image" content="{SITE_URL}img/amaravati-dhyana-buddha.jpg">')
+    return s.replace("</head>", og + "</head>", 1)
+
+
+def build_sitemap():
+    pages = []
+    for dp, dn, fn in os.walk(ROOT):
+        dn[:] = [d for d in dn if not d.startswith(".") and d != "tools"]
+        for f in fn:
+            if f.endswith(".html") and not f.startswith("google"):
+                rel = os.path.relpath(os.path.join(dp, f), ROOT).replace(os.sep, "/")
+                pages.append(rel)
+    pages.sort(key=lambda r: (r != "index.html", r.count("/"), r))
+    today = __import__("datetime").date.today().isoformat()
+    urls = "".join(
+        f"<url><loc>{SITE_URL}{'' if r == 'index.html' else r}</loc><lastmod>{today}</lastmod>"
+        f"<priority>{'1.0' if r == 'index.html' else '0.8' if r.count('/') < 2 else '0.6'}</priority></url>\n"
+        for r in pages)
+    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
+    open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write(
+        f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
+    return len(pages)
+
+
 def process(path):
     page_dir = os.path.dirname(path)
     relpath = os.path.relpath(path, ROOT).replace(os.sep, "/")
@@ -137,6 +192,7 @@ def process(path):
     s = re.sub(r'<script src="[^"]*js/script\.js"[^>]*></script>', "", s)
     s = s.replace("</body>", f'<script src="{rel(page_dir, "js/script.js")}" defer></script></body>', 1)
     s = topic_extras(page_dir, relpath, s)
+    s = seo(relpath, s)
     if s != orig:
         open(path, "w", encoding="utf-8").write(s)
         return True
@@ -222,7 +278,7 @@ def main():
         for f in fn:
             if f.endswith(".html"):
                 changed += process(os.path.join(dp, f))
-    print(f"updated {changed} pages; search index has {build_search_index()} pages")
+    print(f"updated {changed} pages; search index has {build_search_index()} pages; sitemap has {build_sitemap()} pages")
 
 
 if __name__ == "__main__":

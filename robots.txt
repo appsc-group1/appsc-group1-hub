@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://appsc-group1.github.io/appsc-group1-hub/sitemap.xml
